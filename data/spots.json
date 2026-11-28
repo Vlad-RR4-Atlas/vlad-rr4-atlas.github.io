@@ -2217,10 +2217,35 @@
     "postText": "#куори@rr4fiching\n#фарм@rr4fiching\n🐟 Рыба: Разнорыбица\n🗺 Точка клева: 120:89\n\n💬 Комментарий: Заброс в 15 яму, неплохой фарм\n👤 Автор: sanya_bo",
     "postDate": "2026-11-28T21:29:49+00:00",
     "photos": [
-      "https://cdn4.telesco.pe/file/I0t7gHV7f2ulxhqyx3ldqmrvr_Tgpm0kNOMm8-zsCC3_Gkm5Kc77TF-hcv5N2FJtd3w1L7uODmILJ_304Z9sdcVV4MEjrhARskm7nXm5XPWS5Go_FJAtCdGXxTLtza12rSneXkdsfIuWYamfaUtjgu3lV6IKAH9ojDJC52fo_cPOgT-2DvqZ3CejrEjHUUH-eY2Js0KK7FrwX_YOp5ULAIN-tSwLnWxfCF1vENUZp-I3fIhNY9Orrmg_LzRWJxWNi_i3a_Q6FUe38E7nXi_T2pcJ1SjvyEBTFZFV-XlGzevH3G1aj871CP4T7I-dSUzD26r32A2vRWvCEma5X_0Hog.jpg",
-      "https://cdn4.telesco.pe/file/oBiZPY6gDqkToQEq8AJ8QHUFzVICCX03It2zUd70Vp8us_RH5HDG4Ih9x7IwC48uM6yJDksxqY0Pf48JuVgyWiYW2SzV0-2XPppETt6mEqFVpRZkAAmcE88Kl0bNElntenpU5x7lHUeEryDHaVuFGSw4lPtCsyckAB7zW4nLRh26SPvYbMo85UfuibWMtYok7x3_JuKdzrwkIu0h3NXxXB9HQnj9S0F0oq-XexqEJysK_LJ3AbQQRBcMsTDXAShjkO4c-WP9inUMqzRG_w42NrAZbVgVaQM_GxJFekPCMG3vwhIbrborF5_GspK_-XMaxOIN6eTtidTZY4mKWtIqQw.jpg",
-      "https://cdn4.telesco.pe/file/SqT0_QVe_ozhbW7RpPR52O2OHerQRIuvDzigqKlpmpl76llWaUAioIEgIRLxTawtN7pcgxSAQFjl0OpQFVANvL1VktqYJKyA956Ta3CazjQHebXJJjJ2VzGu0IzLJuC0YE2cGcBrqDzLJ7t5neNzjjz6c0Y59Yfw6l85_PP-CB4THoM6_wW66g2AV-tftn8-oRpJRf_1IKw1eMYvoAnHc1uiG7XbQq5q1hxF35dD3nqclZkgY0Z5-W8e6mxxgRqgxBzMqM9IVyXVcmCIVarhD0GjLM6DZtjzUbsoxfriarKPi0jB0Ra49bG97ilwhLrbGfW2UUx2IeMrPipNGgYGAA.jpg",
-      "https://cdn4.telesco.pe/file/eeQ9-lhJOjOhDeEJ6HoYRhxaIYa5qndq0l6G5AYY4rVP-FDvgF-IUBsa1cOLaMuC3to-udDwWwU90WaMIimp8HiPIj2ThzZD4JWnWON7apxvQv4jdjc4uWjqsF9Fy52o1-wNLg_qJ_toSNoZElr-3HnEohzIKVP0s8YjxFIbVt_5i34euWmhG_FnEuEqHTuPvIknMBNciO7cmjPXZmOxbGw-CR4xq7lArsrceTVqoqjXKe8ItjKHjzhShJT7sfv9u3WaTLhM7ainsov6ZAmtOiQiuMPxfN89dZ62mozks7SofiAtbL_LmUtgblqvM81og31yiKyBTXSxQ7SrLaxkdw.jpg"
+      "data/photos/rr4fiching-4527-1.jpg",
+      "data/photos/rr4fiching-4527-2.jpg",
+      "data/photos/rr4fiching-4527-3.jpg",
+      "data/photos/rr4fiching-4527-4.jpg"
+    ],
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "yantarnoe-karp-golyy-64-94-tg-4537",
+    "water": "yantarnoe",
+    "fish": "Карп голый",
+    "coord": "64:94",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4537",
+    "postText": "#янтарное@rr4fiching\n#фарм@rr4fiching\n🐟 Рыба: Карп голый-призрак\n🗺 Точка клева: 64:94\n🎣 Клипса: 35\n🌡 Температура воды: Нормальная\n\n💬 Комментарий: Как-то так...\n👤 Автор: Стивен Кинг",
+    "postDate": "2026-11-28T21:35:16+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4537-1.jpg",
+      "data/photos/rr4fiching-4537-2.jpg",
+      "data/photos/rr4fiching-4537-3.jpg",
+      "data/photos/rr4fiching-4537-4.jpg"
     ],
     "addedAt": "2026-11-28"
   }
