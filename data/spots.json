@@ -2121,5 +2121,32 @@
       "data/photos/rr4pepper-116313-6.jpg"
     ],
     "addedAt": "2026-11-28"
+  },
+  {
+    "id": "komarinoe-lin-53-87-tg-116332",
+    "water": "komarinoe",
+    "fish": "Линь",
+    "coord": "53:87",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/116332",
+    "postText": "#комариное@rr4pepper\n⭐️ Линь \n📌 Точка 53:87, клипса 8\n👤 Автор: URAL_RF4\n💬 ДИП ВИШНЯ\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-11-28T16:54:18+00:00",
+    "photos": [
+      "data/photos/rr4pepper-116332-1.jpg",
+      "data/photos/rr4pepper-116332-2.jpg",
+      "data/photos/rr4pepper-116332-3.jpg",
+      "data/photos/rr4pepper-116332-4.jpg",
+      "data/photos/rr4pepper-116332-5.jpg",
+      "data/photos/rr4pepper-116332-6.jpg"
+    ],
+    "addedAt": "2026-11-28"
   }
 ]
