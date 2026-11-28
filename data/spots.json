@@ -2248,5 +2248,31 @@
       "data/photos/rr4fiching-4537-4.jpg"
     ],
     "addedAt": "2026-11-28"
+  },
+  {
+    "id": "ahtuba-ryba-41-107-tg-116379",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "41:107",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/116379",
+    "postText": "#ахтуба@rr4pepper\n✅✅ Осётр русский\n✅✅ Осётр персидский\n📌 Точка 41:107, клипса 25\n👤 Автор: Рыбак с Донецка\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-11-28T22:43:09+00:00",
+    "photos": [
+      "data/photos/rr4pepper-116379-1.jpg",
+      "data/photos/rr4pepper-116379-2.jpg",
+      "data/photos/rr4pepper-116379-3.jpg",
+      "data/photos/rr4pepper-116379-4.jpg",
+      "data/photos/rr4pepper-116379-5.jpg"
+    ],
+    "addedAt": "2026-11-28"
   }
 ]
