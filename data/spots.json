@@ -2394,16 +2394,17 @@
     "note": null,
     "verified": false,
     "sources": [
-      "tg-vlad-rr-4"
+      "tg-vlad-rr-4",
+      "tg-rr4pepper"
     ],
-    "post": "https://t.me/Vlad_RR_4/1145",
-    "postText": "#комариное@vlad_rr_4\nТрофей⭐️\nРыба🐟: Карась Серебряный\nКоординаты🚩:53:87\nКлипса📏: 8\nНаживка🪱: Old Pal Сладкие сливки 14 \nSmart Boilies Пикантная вишня 16\nДип🍊: Old Pal Сливки\nАвтор: лягушок ква",
-    "postDate": "2026-11-29T13:45:56+00:00",
+    "post": "https://t.me/rr4pepper/116585",
+    "postText": "#комариное@rr4pepper\n⭐ Карась золотой\n⭐ Карась серебряный\n📌 Координаты, 53;87 клипса 8\n💬 Решил закрывать комариное в первый день дало золотого в этот день серебряного с золотым\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-11-29T17:06:25+00:00",
     "photos": [
-      "data/photos/Vlad_RR_4-1145-1.jpg",
-      "data/photos/Vlad_RR_4-1145-2.jpg",
-      "data/photos/Vlad_RR_4-1145-3.jpg",
-      "data/photos/Vlad_RR_4-1145-4.jpg"
+      "data/photos/rr4pepper-116585-1.jpg",
+      "data/photos/rr4pepper-116585-2.jpg",
+      "data/photos/rr4pepper-116585-3.jpg",
+      "data/photos/rr4pepper-116585-4.jpg"
     ],
     "addedAt": "2026-11-29"
   },
@@ -2456,6 +2457,31 @@
       "data/photos/rr4pepper-116551-3.jpg",
       "data/photos/rr4pepper-116551-4.jpg",
       "data/photos/rr4pepper-116551-5.jpg"
+    ],
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": "komarinoe-karas-zolotoy-53-87-tg-116585",
+    "water": "komarinoe",
+    "fish": "Карась золотой",
+    "coord": "53:87",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/116585",
+    "postText": "#комариное@rr4pepper\n⭐ Карась золотой\n⭐ Карась серебряный\n📌 Координаты, 53;87 клипса 8\n💬 Решил закрывать комариное в первый день дало золотого в этот день серебряного с золотым\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-11-29T17:06:25+00:00",
+    "photos": [
+      "data/photos/rr4pepper-116585-1.jpg",
+      "data/photos/rr4pepper-116585-2.jpg",
+      "data/photos/rr4pepper-116585-3.jpg",
+      "data/photos/rr4pepper-116585-4.jpg"
     ],
     "addedAt": "2026-11-29"
   }
