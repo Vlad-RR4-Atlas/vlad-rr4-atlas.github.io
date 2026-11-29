@@ -2327,5 +2327,31 @@
       "data/photos/rr4pepper-116404-5.jpg"
     ],
     "addedAt": "2026-11-29"
+  },
+  {
+    "id": "ahtuba-ryba-126-133-tg-1140",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "126:133",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1140",
+    "postText": "#Ахтуба@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Буффало большеротый \nКоординаты🚩: 126:133\nКлипса📏: 17\nНаживка🪱: Helen Van Zandt Красный криль 18 Old Pal Краб и мидии Soluble 20\nДип🍊: Helen Van Zandt Красный криль\nАвтор: 2post",
+    "postDate": "2026-11-29T10:03:19+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1140-1.jpg",
+      "data/photos/Vlad_RR_4-1140-2.jpg",
+      "data/photos/Vlad_RR_4-1140-3.jpg",
+      "data/photos/Vlad_RR_4-1140-4.jpg",
+      "data/photos/Vlad_RR_4-1140-5.jpg"
+    ],
+    "addedAt": "2026-11-29"
   }
 ]
