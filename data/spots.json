@@ -2381,5 +2381,30 @@
       "data/photos/rr4pepper-116436-5.jpg"
     ],
     "addedAt": "2026-11-29"
+  },
+  {
+    "id": "komarinoe-karas-serebryanyy-53-87-tg-1145",
+    "water": "komarinoe",
+    "fish": "Карась серебряный",
+    "coord": "53:87",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1145",
+    "postText": "#комариное@vlad_rr_4\nТрофей⭐️\nРыба🐟: Карась Серебряный\nКоординаты🚩:53:87\nКлипса📏: 8\nНаживка🪱: Old Pal Сладкие сливки 14 \nSmart Boilies Пикантная вишня 16\nДип🍊: Old Pal Сливки\nАвтор: лягушок ква",
+    "postDate": "2026-11-29T13:45:56+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1145-1.jpg",
+      "data/photos/Vlad_RR_4-1145-2.jpg",
+      "data/photos/Vlad_RR_4-1145-3.jpg",
+      "data/photos/Vlad_RR_4-1145-4.jpg"
+    ],
+    "addedAt": "2026-11-29"
   }
 ]
