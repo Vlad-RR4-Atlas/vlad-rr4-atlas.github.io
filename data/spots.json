@@ -2512,5 +2512,31 @@
       "data/photos/rr4fiching-4531-6.jpg"
     ],
     "addedAt": "2026-11-30"
+  },
+  {
+    "id": "ahtuba-ryba-84-108-tg-116726",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "84:108",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/116726",
+    "postText": "#ахтуба@rr4pepper\n⭐️ Стерлядь\n📌 Точка 84:108, клипса 17\n👤 Автор: RUStam116Rus\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-11-30T11:42:58+00:00",
+    "photos": [
+      "data/photos/rr4pepper-116726-1.jpg",
+      "data/photos/rr4pepper-116726-2.jpg",
+      "data/photos/rr4pepper-116726-3.jpg",
+      "data/photos/rr4pepper-116726-4.jpg",
+      "data/photos/rr4pepper-116726-5.jpg"
+    ],
+    "addedAt": "2026-11-30"
   }
 ]
