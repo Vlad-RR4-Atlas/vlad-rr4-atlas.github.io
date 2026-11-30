@@ -37,6 +37,7 @@ export function validate({ meta, sources, waters, spots, reels, rods, builds, ge
     if (w.level !== null && !(Number.isInteger(w.level) && w.level >= 1 && w.level <= 60)) err(at, 'level должен быть 1-60 или null');
     if (!isNullOrNum(w.species) || !isNullOrNum(w.recordG)) err(at, 'species и recordG должны быть числами или null');
     if (!w.summary) err(at, 'нет summary');
+    if (w.tags !== undefined && !(Array.isArray(w.tags) && w.tags.every((t) => typeof t === 'string' && t.length >= 4))) err(at, 'tags: список строк не короче 4 символов');
     if (!known(w.sources)) err(at, 'неизвестный источник');
   });
 

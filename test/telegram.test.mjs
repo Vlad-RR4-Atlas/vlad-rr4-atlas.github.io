@@ -85,3 +85,16 @@ test('splitUpdates обновляет существующую точку бол
   // новая точка уходит в остальные
   assert.equal(splitUpdates([{ ...c, coord: '1:1' }], [known]).rest.length, 1);
 });
+
+test('водоём находится по тегу: #Норвежское и «Архипелаг» без полного названия', () => {
+  const waters = [
+    { id: 'ladozhskoe-ozero', name: 'Ладожское озеро' },
+    { id: 'ladozhskiy-arhipelag', name: 'Ладожский архипелаг', tags: ['архипелаг'] },
+    { id: 'norvezhskoe-more', name: 'Норвежское море', tags: ['норвежск'] },
+  ];
+  const c = { waters, fishNames: ['Треска'], sourceId: 'tg-x' };
+  const post = (text) => ({ id: 1, url: 'https://t.me/x/1', date: null, text, photos: [] });
+  assert.equal(extractSpots(post('#Норвежское Треска Координаты: 700:400'), c)[0]?.water, 'norvezhskoe-more');
+  assert.equal(extractSpots(post('Архипелаг. Координаты: 50:60'), c)[0]?.water, 'ladozhskiy-arhipelag');
+  assert.equal(extractSpots(post('Ладожское озеро Координаты: 50:60'), c)[0]?.water, 'ladozhskoe-ozero');
+});

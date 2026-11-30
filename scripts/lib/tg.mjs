@@ -41,6 +41,16 @@ function mentions(text, w) {
   return name.split(/\s+/).every((word) => text.includes(stem(word)));
 }
 
+/**
+ * Водоём поста. Сначала смотрим теги водоёма (поле tags в waters.json): авторы часто пишут одно слово,
+ * например #Норвежское или «Архипелаг». Тег сравнивается с началом слова, поэтому «норвежск» найдёт и «Норвежское».
+ * Если тегов в тексте нет, ищем по названию водоёма.
+ */
+export function findWater(text, waters) {
+  const byTag = waters.find((w) => (w.tags ?? []).some((t) => new RegExp(`(?:^|[^\\p{L}])${norm(t)}`, 'u').test(text)));
+  return byTag ?? waters.find((w) => mentions(text, w));
+}
+
 // Координата принимается, только если рядом есть слово «коорд» или «точка»: иначе «в 21:30» было бы временем.
 const COORD_NEAR = /(?:коорд\p{L}*\.?|точк\p{L}*)\W{0,12}(\d{1,3})\s*[:;хx]\s*(\d{1,3})/giu;
 
@@ -70,7 +80,7 @@ function field(text, label) {
  */
 export function extractSpots(post, { waters, fishNames, sourceId }) {
   const text = norm(post.text);
-  const water = waters.find((w) => mentions(text, w));
+  const water = findWater(text, waters);
   if (!water) return [];
   const coords = [...post.text.matchAll(COORD_NEAR)].map((m) => `${m[1]}:${m[2]}`);
   if (!coords.length) return [];
