@@ -2727,5 +2727,31 @@
       "data/photos/rr4fiching-4623-3.jpg"
     ],
     "addedAt": "2026-11-30"
+  },
+  {
+    "id": "mednoe-karasekarp-57-50-tg-116866",
+    "water": "mednoe",
+    "fish": "Карасекарп",
+    "coord": "57:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/116866",
+    "postText": "#медное@rr4pepper\n⭐️🐡 Карасекарп\n📌 Точка 57:50, клипса 5-6\n💧 Температура нормальная\n👤 Автор: ololoB\n💬 Хороший фарм серебра (за 1 час 800+ серы)\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-11-30T23:41:09+00:00",
+    "photos": [
+      "data/photos/rr4pepper-116866-1.jpg",
+      "data/photos/rr4pepper-116866-2.jpg",
+      "data/photos/rr4pepper-116866-3.jpg",
+      "data/photos/rr4pepper-116866-4.jpg",
+      "data/photos/rr4pepper-116866-5.jpg"
+    ],
+    "addedAt": "2026-11-30"
   }
 ]
