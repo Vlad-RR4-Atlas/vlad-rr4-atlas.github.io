@@ -2817,5 +2817,31 @@
       "data/photos/rr4pepper-116947-5.jpg"
     ],
     "addedAt": "2026-12-01"
+  },
+  {
+    "id": "mednoe-karp-56-50-tg-116982",
+    "water": "mednoe",
+    "fish": "Карп",
+    "coord": "56:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/116982",
+    "postText": "#медное@rr4pepper\n✅✅ Карпы Кои, Динкенбюли\n📌 Точка 56:50, клипса 17\n💧 Температура нормальная\n👤 Автор: sledkomrusfed\n💬 Кидаем прямо. Первые 4 часа стояла на б1 крюки, шли и цвет, и зеркальные карпы, и немцы зеркальные. Дальше поставила огромный 4 крюки, и сел уже красивый черный Кои, шел как троф, но к сожалению не завезло)\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-01T14:40:21+00:00",
+    "photos": [
+      "data/photos/rr4pepper-116982-1.jpg",
+      "data/photos/rr4pepper-116982-2.jpg",
+      "data/photos/rr4pepper-116982-3.jpg",
+      "data/photos/rr4pepper-116982-4.jpg",
+      "data/photos/rr4pepper-116982-5.jpg"
+    ],
+    "addedAt": "2026-12-01"
   }
 ]
