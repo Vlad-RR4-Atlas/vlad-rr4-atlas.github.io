@@ -1992,22 +1992,19 @@
     "coord": "67:57",
     "place": null,
     "bait": null,
-    "groundbait": null,
+    "groundbait": "Молотая кукуруза + кокос и сливки 5 7 8 + бисквит + кокосовый крем",
     "clip": null,
     "note": null,
     "verified": false,
     "sources": [
-      "tg-vlad-rr-4"
+      "tg-vlad-rr-4",
+      "tg-rr4fiching"
     ],
-    "post": "https://t.me/Vlad_RR_4/1127",
-    "postText": "#медное@vlad_rr_4\nТрофей⭐️ (х2)\nРыба🐟: Карасекарп\nКоординаты🚩: 67:57\nКлипса📏: 5\nНаживка🪱: Smart Boilies Смесь специй PopUp 12\nOld Pal Пряности\nДип🍊: Mad Mayers Дьявольски Жгучий \nАвтор: komkom_12",
-    "postDate": "2026-11-28T07:37:10+00:00",
+    "post": "https://t.me/rr4fiching/4626",
+    "postText": "#медное@rr4fiching\n#фарм@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Карасекарп,Карась серебряный\n🗺 Точка клева: 67 : 57\n🎣 Клипса: 5 м\n🌡 Температура: нормальная\n🪣 Прикорм: Молотая кукуруза + кокос и сливки 5 7 8 + бисквит + кокосовый крем\n\n💬 Комментарий: Много трофеев в чате,неплохой фарм\n\n👤 Автор: MrSpot\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-01T17:09:37+00:00",
     "photos": [
-      "data/photos/Vlad_RR_4-1127-1.jpg",
-      "data/photos/Vlad_RR_4-1127-2.jpg",
-      "data/photos/Vlad_RR_4-1127-3.jpg",
-      "data/photos/Vlad_RR_4-1127-4.jpg",
-      "data/photos/Vlad_RR_4-1127-5.jpg"
+      "data/photos/rr4fiching-4626-1.jpg"
     ],
     "addedAt": "2026-11-28"
   },
@@ -2841,6 +2838,28 @@
       "data/photos/rr4pepper-116982-3.jpg",
       "data/photos/rr4pepper-116982-4.jpg",
       "data/photos/rr4pepper-116982-5.jpg"
+    ],
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "mednoe-karas-serebryanyy-67-57-tg-4626",
+    "water": "mednoe",
+    "fish": "Карась серебряный",
+    "coord": "67:57",
+    "place": null,
+    "bait": null,
+    "groundbait": "Молотая кукуруза + кокос и сливки 5 7 8 + бисквит + кокосовый крем",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4626",
+    "postText": "#медное@rr4fiching\n#фарм@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Карасекарп,Карась серебряный\n🗺 Точка клева: 67 : 57\n🎣 Клипса: 5 м\n🌡 Температура: нормальная\n🪣 Прикорм: Молотая кукуруза + кокос и сливки 5 7 8 + бисквит + кокосовый крем\n\n💬 Комментарий: Много трофеев в чате,неплохой фарм\n\n👤 Автор: MrSpot\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-01T17:09:37+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4626-1.jpg"
     ],
     "addedAt": "2026-12-01"
   }
