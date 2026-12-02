@@ -2938,5 +2938,55 @@
       "data/photos/Vlad_RR_4-1185-4.jpg"
     ],
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "losinoe-lyagushka-84-83-tg-4650",
+    "water": "losinoe",
+    "fish": "Лягушка",
+    "coord": "84:83",
+    "place": null,
+    "bait": "Лягушка",
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4650",
+    "postText": "#лосиное@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Щука панцирная\n🗺 Точка клева: 84:83\n🪱 Наживка: Лягушка\n🎣 Клипса: 12\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-02T18:40:04+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4650-1.jpg",
+      "data/photos/rr4fiching-4650-2.jpg",
+      "data/photos/rr4fiching-4650-3.jpg",
+      "data/photos/rr4fiching-4650-4.jpg"
+    ],
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "losinoe-schuka-84-83-tg-4650",
+    "water": "losinoe",
+    "fish": "Щука",
+    "coord": "84:83",
+    "place": null,
+    "bait": "Лягушка",
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4650",
+    "postText": "#лосиное@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Щука панцирная\n🗺 Точка клева: 84:83\n🪱 Наживка: Лягушка\n🎣 Клипса: 12\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-02T18:40:04+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4650-1.jpg",
+      "data/photos/rr4fiching-4650-2.jpg",
+      "data/photos/rr4fiching-4650-3.jpg",
+      "data/photos/rr4fiching-4650-4.jpg"
+    ],
+    "addedAt": "2026-12-02"
   }
 ]
