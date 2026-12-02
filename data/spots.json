@@ -2888,5 +2888,55 @@
       "data/photos/rr4pepper-117122-6.jpg"
     ],
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "staryy-ostrog-gustera-9-50-tg-1185",
+    "water": "staryy-ostrog",
+    "fish": "Густера",
+    "coord": "9:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1185",
+    "postText": "#СтарыйОстрог@vlad_rr4 \nТрофей⭐️\nРыба🐟: Густера\nКоординаты🚩: 9:50\nКлипса📏: 10\nНаживка🪱: Old Pal Карамель 8\nOld Pal Крем-брюле 8\nДип🍊: Old Pal Сливки\nАвтор: редкий пескарь приди",
+    "postDate": "2026-12-02T18:13:47+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1185-1.jpg",
+      "data/photos/Vlad_RR_4-1185-2.jpg",
+      "data/photos/Vlad_RR_4-1185-3.jpg",
+      "data/photos/Vlad_RR_4-1185-4.jpg"
+    ],
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "staryy-ostrog-peskar-9-50-tg-1185",
+    "water": "staryy-ostrog",
+    "fish": "Пескарь",
+    "coord": "9:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1185",
+    "postText": "#СтарыйОстрог@vlad_rr4 \nТрофей⭐️\nРыба🐟: Густера\nКоординаты🚩: 9:50\nКлипса📏: 10\nНаживка🪱: Old Pal Карамель 8\nOld Pal Крем-брюле 8\nДип🍊: Old Pal Сливки\nАвтор: редкий пескарь приди",
+    "postDate": "2026-12-02T18:13:47+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1185-1.jpg",
+      "data/photos/Vlad_RR_4-1185-2.jpg",
+      "data/photos/Vlad_RR_4-1185-3.jpg",
+      "data/photos/Vlad_RR_4-1185-4.jpg"
+    ],
+    "addedAt": "2026-12-02"
   }
 ]
