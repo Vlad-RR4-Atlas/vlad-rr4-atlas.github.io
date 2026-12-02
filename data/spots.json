@@ -2988,5 +2988,29 @@
       "data/photos/rr4fiching-4650-4.jpg"
     ],
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "yama-chavycha-225-186-tg-4658",
+    "water": "yama",
+    "fish": "Чавыча",
+    "coord": "225:186",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4658",
+    "postText": "#яма@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Чавыча\n🗺 Точка клева: 225:186\n🎣 Скорость: 16\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-02T18:48:18+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4658-1.jpg",
+      "data/photos/rr4fiching-4658-2.jpg",
+      "data/photos/rr4fiching-4658-3.jpg"
+    ],
+    "addedAt": "2026-12-02"
   }
 ]
