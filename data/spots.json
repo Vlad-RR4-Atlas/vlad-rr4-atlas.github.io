@@ -3012,5 +3012,29 @@
       "data/photos/rr4fiching-4658-3.jpg"
     ],
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "komarinoe-ukleyka-72-78-tg-4664",
+    "water": "komarinoe",
+    "fish": "Уклейка",
+    "coord": "72:78",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4664",
+    "postText": "#комариное@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Уклейка\n🗺 Точка клева: 72:78\n🎣 Глубина: 18\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-02T19:06:21+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4664-1.jpg",
+      "data/photos/rr4fiching-4664-2.jpg",
+      "data/photos/rr4fiching-4664-3.jpg"
+    ],
+    "addedAt": "2026-12-02"
   }
 ]
