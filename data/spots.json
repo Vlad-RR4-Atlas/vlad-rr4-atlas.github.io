@@ -3197,5 +3197,31 @@
       "data/photos/rr4pepper-117329-6.jpg"
     ],
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "ahtuba-ryba-141-98-tg-117335",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "141:98",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая кукуруза, специи 12, красный криль 8/4, жгучий 6, красный криль.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117335",
+    "postText": "#ахтуба@rr4pepper\n⭐️🐡 Буффало большеротый\n📌 Точка 141:98, клипса 8\n💬 Океанский криль 20 + Смесь специй 20 + Красный криль. Прикорм - молотая кукуруза, специи 12, красный криль 8/4, жгучий 6, красный криль.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-03T13:51:06+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117335-1.jpg",
+      "data/photos/rr4pepper-117335-2.jpg",
+      "data/photos/rr4pepper-117335-3.jpg",
+      "data/photos/rr4pepper-117335-4.jpg",
+      "data/photos/rr4pepper-117335-5.jpg"
+    ],
+    "addedAt": "2026-12-03"
   }
 ]
