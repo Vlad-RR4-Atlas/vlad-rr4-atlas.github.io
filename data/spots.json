@@ -3118,5 +3118,32 @@
       "data/photos/rr4pepper-117251-6.jpg"
     ],
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "mednoe-ryba-56-50-tg-117268",
+    "water": "mednoe",
+    "fish": null,
+    "coord": "56:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117268",
+    "postText": "🐡🐡🐡🐡 Вкусный фарм на приятных рыбах. Сборку подглядел у Коржика. Спасибо ему)\n\n#медное@rr4pepper\n💰 Фарм серебра 1 час\n📌 Точка 56:50, клипса 17\n💧 Температура нормальная",
+    "postDate": "2026-12-03T05:24:59+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117268-1.jpg",
+      "data/photos/rr4pepper-117268-2.jpg",
+      "data/photos/rr4pepper-117268-3.jpg",
+      "data/photos/rr4pepper-117268-4.jpg",
+      "data/photos/rr4pepper-117268-5.jpg",
+      "data/photos/rr4pepper-117268-6.jpg"
+    ],
+    "addedAt": "2026-12-03"
   }
 ]
