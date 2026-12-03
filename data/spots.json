@@ -3065,5 +3065,31 @@
       "data/photos/rr4fiching-4675-5.jpg"
     ],
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "vyunok-elec-107-100-tg-117246",
+    "water": "vyunok",
+    "fish": "Елец",
+    "coord": "107:100",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117246",
+    "postText": "#вьюнок@rr4pepper\n⭐️ Елец \n📌 Точка 107:100, спуск 18\n💬 Муха\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-02T23:52:44+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117246-1.jpg",
+      "data/photos/rr4pepper-117246-2.jpg",
+      "data/photos/rr4pepper-117246-3.jpg",
+      "data/photos/rr4pepper-117246-4.jpg",
+      "data/photos/rr4pepper-117246-5.jpg"
+    ],
+    "addedAt": "2026-12-03"
   }
 ]
