@@ -3170,5 +3170,32 @@
       "data/photos/rr4pepper-117303-4.jpg"
     ],
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "yantarnoe-karp-zerkalnyy-169-83-tg-117329",
+    "water": "yantarnoe",
+    "fish": "Карп зеркальный",
+    "coord": "169:83",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая кукуруза, краб 3/4/7, красный криль 8, краб и мидии.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117329",
+    "postText": "#янтарное@rr4pepper\n✅⭐ Карп зеркальный - призрак\n📌 Точка 169:83, клипса 35\n💧 Температура повышенная\n💬 Красный криль 18 + Краб и мидии Soluble 20 + Королевский краб. Прикорм - молотая кукуруза, краб 3/4/7, красный криль 8, краб и мидии.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-03T13:46:59+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117329-1.jpg",
+      "data/photos/rr4pepper-117329-2.jpg",
+      "data/photos/rr4pepper-117329-3.jpg",
+      "data/photos/rr4pepper-117329-4.jpg",
+      "data/photos/rr4pepper-117329-5.jpg",
+      "data/photos/rr4pepper-117329-6.jpg"
+    ],
+    "addedAt": "2026-12-03"
   }
 ]
