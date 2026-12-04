@@ -2751,17 +2751,17 @@
     "note": null,
     "verified": false,
     "sources": [
-      "tg-rr4pepper"
+      "tg-rr4pepper",
+      "tg-vlad-rr-4"
     ],
-    "post": "https://t.me/rr4pepper/116866",
-    "postText": "#медное@rr4pepper\n⭐️🐡 Карасекарп\n📌 Точка 57:50, клипса 5-6\n💧 Температура нормальная\n👤 Автор: ololoB\n💬 Хороший фарм серебра (за 1 час 800+ серы)\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
-    "postDate": "2026-11-30T23:41:09+00:00",
+    "post": "https://t.me/Vlad_RR_4/1204",
+    "postText": "#медное@vlad_rr_4\nФарм\nРыба🐟: Карп чешуйчатый, Карасекарп\nКоординаты🚩: 57:50\nКлипса📏: 5\nНаживка🪱: \nSmart Boilies Смесь специй PopUp 12 Old Pal пряности\nДип🍊: Mad Mayers дьявольски жгучий\nВремя ловли⏱: 1 час \nСадок💵: 850 монет\nАвтор: Mark_Krasava",
+    "postDate": "2026-12-04T19:54:37+00:00",
     "photos": [
-      "data/photos/rr4pepper-116866-1.jpg",
-      "data/photos/rr4pepper-116866-2.jpg",
-      "data/photos/rr4pepper-116866-3.jpg",
-      "data/photos/rr4pepper-116866-4.jpg",
-      "data/photos/rr4pepper-116866-5.jpg"
+      "data/photos/Vlad_RR_4-1204-1.jpg",
+      "data/photos/Vlad_RR_4-1204-2.jpg",
+      "data/photos/Vlad_RR_4-1204-3.jpg",
+      "data/photos/Vlad_RR_4-1204-4.jpg"
     ],
     "addedAt": "2026-11-30"
   },
@@ -3401,6 +3401,31 @@
       "data/photos/rr4fiching-4685-3.jpg",
       "data/photos/rr4fiching-4685-4.jpg",
       "data/photos/rr4fiching-4685-5.jpg"
+    ],
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "mednoe-karp-cheshuychatyy-57-50-tg-1204",
+    "water": "mednoe",
+    "fish": "Карп чешуйчатый",
+    "coord": "57:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1204",
+    "postText": "#медное@vlad_rr_4\nФарм\nРыба🐟: Карп чешуйчатый, Карасекарп\nКоординаты🚩: 57:50\nКлипса📏: 5\nНаживка🪱: \nSmart Boilies Смесь специй PopUp 12 Old Pal пряности\nДип🍊: Mad Mayers дьявольски жгучий\nВремя ловли⏱: 1 час \nСадок💵: 850 монет\nАвтор: Mark_Krasava",
+    "postDate": "2026-12-04T19:54:37+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1204-1.jpg",
+      "data/photos/Vlad_RR_4-1204-2.jpg",
+      "data/photos/Vlad_RR_4-1204-3.jpg",
+      "data/photos/Vlad_RR_4-1204-4.jpg"
     ],
     "addedAt": "2026-12-04"
   }
