@@ -3380,5 +3380,31 @@
       "data/photos/rr4pepper-117494-5.jpg"
     ],
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "kuori-schuka-116-86-tg-4685",
+    "water": "kuori",
+    "fish": "Щука",
+    "coord": "116:86",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4685",
+    "postText": "#куори@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Щука\n🗺 Точка клева: 116:86 15 яма\n🎣 Скорость: 50\n\n👤 Автор: Рыбачёк22\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-04T15:04:52+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4685-1.jpg",
+      "data/photos/rr4fiching-4685-2.jpg",
+      "data/photos/rr4fiching-4685-3.jpg",
+      "data/photos/rr4fiching-4685-4.jpg",
+      "data/photos/rr4fiching-4685-5.jpg"
+    ],
+    "addedAt": "2026-12-04"
   }
 ]
