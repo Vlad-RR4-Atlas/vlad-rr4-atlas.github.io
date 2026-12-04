@@ -3327,5 +3327,32 @@
       "data/photos/rr4pepper-117449-6.jpg"
     ],
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "mednoe-ryba-67-57-tg-117488",
+    "water": "mednoe",
+    "fish": null,
+    "coord": "67:57",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117488",
+    "postText": "#медное@rr4peppr\n💰 Фарм серебра\n📌 Точка 67:57, клипса 5\n💧 Температура нормальная\n👤 Автор: рыболов виталик .\n💬 Неплохая сумма получилась\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-04T10:56:30+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117488-1.jpg",
+      "data/photos/rr4pepper-117488-2.jpg",
+      "data/photos/rr4pepper-117488-3.jpg",
+      "data/photos/rr4pepper-117488-4.jpg",
+      "data/photos/rr4pepper-117488-5.jpg",
+      "data/photos/rr4pepper-117488-6.jpg"
+    ],
+    "addedAt": "2026-12-04"
   }
 ]
