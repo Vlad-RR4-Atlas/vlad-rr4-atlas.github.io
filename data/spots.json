@@ -3270,8 +3270,34 @@
       "data/photos/rr4pepper-117427-2.jpg",
       "data/photos/rr4pepper-117427-3.jpg",
       "data/photos/rr4pepper-117427-4.jpg",
-      "https://cdn4.telesco.pe/file/Cca9owSghnt6-kRmMSJ6hZIvI6ALJxfbJzleiHtyZbEyUpYFdBzakKFxOE1ciyNJ6htL1eWGg-MRNE6keJSiISO3-bVddme997tk-a7etaPYG1M6V0vOO4xFDs8ZAz_KKagX9tiCSNdUyEfQxlep5K58aTLciCNX6ZCGOKu-M6fjSepMqYuFv4lAvDpUhaIb8tbaALomuArUb927WdNpbrZVxI3uGr3Un_QUtDNUFpx6-1BWPkZA2v28cZe2LbGwU5Z_eJs5bM38ZKhPn-loiG0iMW5NqalgdPWc2LkHn-KsXiQ01ITwOCmZJg4Etgfp5nPr1Fv-0xd7jeYf9zlAWA.jpg",
-      "https://cdn4.telesco.pe/file/iyud_416apEPoFu9IO_q3dPSSXniMtRW7mypNzeffM2PP9iM1dnkN9lB8_uBtFfUCi8DkP5FznnIAY-voA6ERN9Mk_euObukSLMq4qRyA4eFnE4I3Nwn1bEmRojz03-XxHIDG8iab7YSVWQ4LJ1zjvzNo_5Qeyuyfcj4qkr-thk3nzAioMOrG4lVVaGYdnspcYghEyqO0M8K4oLTb3CdJeBsr0_78winF3UjEOyhKJF__4_h8tqt6FNPn90gv1YuGUZq_K0d3wJE7HT5ozpngTfFwoMsRR9jwuYJrBpVvGDqjQQUmCuTYgrOACeLSdj2NRmt4e52n-WYDIPN1dINIQ.jpg"
+      "data/photos/rr4pepper-117427-5.jpg",
+      "data/photos/rr4pepper-117427-6.jpg"
+    ],
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "komarinoe-ryba-80-90-tg-117444",
+    "water": "komarinoe",
+    "fish": null,
+    "coord": "80:90",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117444",
+    "postText": "#комариное@rr4pepper\n⭐️ Язь\n📌 Точка 80:90, глубина 185\n💬 Заброс на 75%. Сверчок + Кукуруза\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-04T04:20:21+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117444-1.jpg",
+      "data/photos/rr4pepper-117444-2.jpg",
+      "data/photos/rr4pepper-117444-3.jpg",
+      "data/photos/rr4pepper-117444-4.jpg",
+      "data/photos/rr4pepper-117444-5.jpg"
     ],
     "addedAt": "2026-12-04"
   }
