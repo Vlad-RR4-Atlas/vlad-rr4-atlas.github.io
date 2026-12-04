@@ -3300,5 +3300,32 @@
       "data/photos/rr4pepper-117444-5.jpg"
     ],
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "komarinoe-ryba-83-86-tg-117449",
+    "water": "komarinoe",
+    "fish": null,
+    "coord": "83:86",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117449",
+    "postText": "#комариное@rr4pepper\n⭐️ Язь\n📌 Точка 83:86, клипса 9\n💬 Сверчок. Прикорм стандартный по шаблону игры.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-04T04:23:47+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117449-1.jpg",
+      "data/photos/rr4pepper-117449-2.jpg",
+      "data/photos/rr4pepper-117449-3.jpg",
+      "data/photos/rr4pepper-117449-4.jpg",
+      "data/photos/rr4pepper-117449-5.jpg",
+      "data/photos/rr4pepper-117449-6.jpg"
+    ],
+    "addedAt": "2026-12-04"
   }
 ]
