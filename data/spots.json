@@ -3507,5 +3507,31 @@
       "data/photos/rr4fiching-4695-5.jpg"
     ],
     "addedAt": "2026-12-05"
+  },
+  {
+    "id": "vyunok-ersh-nosar-99-121-tg-4700",
+    "water": "vyunok",
+    "fish": "Ёрш-носарь",
+    "coord": "99:121",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4700",
+    "postText": "#вьюнок@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Ерш-носарь\n🗺 Точка клева: 99:121\n🎣 Клипса: 10 м\n\n👤 Автор: Рыбачёк22\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-05T14:06:25+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4700-1.jpg",
+      "data/photos/rr4fiching-4700-2.jpg",
+      "data/photos/rr4fiching-4700-3.jpg",
+      "data/photos/rr4fiching-4700-4.jpg",
+      "data/photos/rr4fiching-4700-5.jpg"
+    ],
+    "addedAt": "2026-12-05"
   }
 ]
