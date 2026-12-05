@@ -3456,5 +3456,32 @@
       "data/photos/rr4pepper-117611-6.jpg"
     ],
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "ahtuba-ryba-33-103-tg-117664",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "33:103",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117664",
+    "postText": "#ахтуба@rr4pepper\n✅⭐ Осётр персидский\n📌 Точка 33:103, клипса 17\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-05T10:59:16+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117664-1.jpg",
+      "data/photos/rr4pepper-117664-2.jpg",
+      "data/photos/rr4pepper-117664-3.jpg",
+      "data/photos/rr4pepper-117664-4.jpg",
+      "data/photos/rr4pepper-117664-5.jpg",
+      "data/photos/rr4pepper-117664-6.jpg"
+    ],
+    "addedAt": "2026-12-05"
   }
 ]
