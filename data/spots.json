@@ -3750,5 +3750,32 @@
       "data/photos/rr4pepper-117880-5.jpg"
     ],
     "addedAt": "2026-12-06"
+  },
+  {
+    "id": "yantarnoe-karp-83-145-tg-117929",
+    "water": "yantarnoe",
+    "fish": "Карп",
+    "coord": "83:145",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая кукуруза, смесь специй 16 (дробл), специи 8/12, жгучий 6, специи.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/117929",
+    "postText": "#янтарное@rr4pepper\n✅✅⭐ Трофейные карпы\n📌 Точка 83:145, клипса 35\n💧 Температура нормальная\n💬 Уловы разных игроков. Нейтральный 25 + Смесь специй 20 + Дьявольски жгучий. Прикорм - молотая кукуруза, смесь специй 16 (дробл), специи 8/12, жгучий 6, специи.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-06T07:59:44+00:00",
+    "photos": [
+      "data/photos/rr4pepper-117929-1.jpg",
+      "data/photos/rr4pepper-117929-2.jpg",
+      "data/photos/rr4pepper-117929-3.jpg",
+      "data/photos/rr4pepper-117929-4.jpg",
+      "data/photos/rr4pepper-117929-5.jpg",
+      "data/photos/rr4pepper-117929-6.jpg"
+    ],
+    "addedAt": "2026-12-06"
   }
 ]
