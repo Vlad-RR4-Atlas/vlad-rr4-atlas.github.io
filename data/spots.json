@@ -4077,5 +4077,29 @@
       "data/photos/Vlad_RR_4-1217-6.jpg"
     ],
     "addedAt": "2026-12-06"
+  },
+  {
+    "id": "komarinoe-ryba-42-72-tg-118178",
+    "water": "komarinoe",
+    "fish": null,
+    "coord": "42:72",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118178",
+    "postText": "#комариное@rr4pepper\n⭐️ Трофейные ротаны\n📌 Точка 42:72, глубина 50\n💬 На кусочки рыбы\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-07T09:42:21+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118178-1.jpg",
+      "data/photos/rr4pepper-118178-2.jpg",
+      "data/photos/rr4pepper-118178-3.jpg"
+    ],
+    "addedAt": "2026-12-07"
   }
 ]
