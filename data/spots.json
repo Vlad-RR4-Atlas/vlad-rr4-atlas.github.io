@@ -3388,14 +3388,14 @@
     "sources": [
       "tg-rr4pepper"
     ],
-    "post": "https://t.me/rr4pepper/117950",
-    "postText": "#ахтуба@rr4pepper\n⭐️ Колюшка малая южная\n📌 Точка 60:112, клипса 6\n👤 Автор: KisLoroD_Azzzz\n💬 Ура 93⭐!\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
-    "postDate": "2026-12-06T10:13:30+00:00",
+    "post": "https://t.me/rr4pepper/118390",
+    "postText": "#ахтуба@rr4pepper\n✅ Стерлядь\n📌 Точка 60:112, клипса 17\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T01:09:36+00:00",
     "photos": [
-      "data/photos/rr4pepper-117950-1.jpg",
-      "data/photos/rr4pepper-117950-2.jpg",
-      "data/photos/rr4pepper-117950-3.jpg",
-      "data/photos/rr4pepper-117950-4.jpg"
+      "data/photos/rr4pepper-118390-1.jpg",
+      "data/photos/rr4pepper-118390-2.jpg",
+      "data/photos/rr4pepper-118390-3.jpg",
+      "data/photos/rr4pepper-118390-4.jpg"
     ],
     "addedAt": "2026-12-04"
   },
@@ -4175,5 +4175,31 @@
       "data/photos/rr4pepper-118265-4.jpg"
     ],
     "addedAt": "2026-12-07"
+  },
+  {
+    "id": "volhov-ryba-95-110-tg-118394",
+    "water": "volhov",
+    "fish": null,
+    "coord": "95:110",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118394",
+    "postText": "#волхов@rr4pepper\n⭐️ Лосось ладожский\n📌 Точка 95:110, твичинг\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T01:11:40+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118394-1.jpg",
+      "data/photos/rr4pepper-118394-2.jpg",
+      "data/photos/rr4pepper-118394-3.jpg",
+      "data/photos/rr4pepper-118394-4.jpg",
+      "https://cdn4.telesco.pe/file/L8u85Lmm1F-QzA3WveCQIPQAMoAGHcLS4OR0EKXMyWI_nhUuCdVG9d6niwJ_bvHuBhfUNKI8bRYpgX-alpM_WaaY90aoW_eSpUXjRCBWT3aY9l_kHEGTePBldSNoTKrUbK2OBGTd2LOH0NQesrOyitmGNpiUk-8H_ztC0z4_oMAAxHPgsP1ZGAUA6iz1HaK0eJO2PtgLHfR4A_wGlUPd07i0wXScqPnVonPvcYL0mWcA8j-wklAmg2Vf7hu9E_N0pQqLhjzD6KUBKDlCLHkJc-pRfirRs6ZrX2e5Br687zObMiOjtYucKqM8dZST0-KuU-6Ut7HfuCJzTDIk_9Nd3g.jpg"
+    ],
+    "addedAt": "2026-12-08"
   }
 ]
