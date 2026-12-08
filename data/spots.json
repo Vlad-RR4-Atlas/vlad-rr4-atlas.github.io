@@ -3931,14 +3931,16 @@
       "tg-rr4pepper",
       "tg-vlad-rr-4"
     ],
-    "post": "https://t.me/Vlad_RR_4/1226",
-    "postText": "#янтарное@vlad_rr4\nтрофей\nРыба🐟: карп зеркальный, карп линейный, карп голый, карп чешуйчатый, карп зеркальный - призрак\nТочка📌: 83:145\nКлипса📌: 35\nНаживка🪱: нейтральный 25, смесь специй 20\nДип🍊: дьявольски жгучий\nВремя ловли⏱️: 6 часов высед\nПрикорм: молотая кукуруза, смесь специй поп ап 16 (дробл), специи 8, специи 12, жгучий 6, специи\nавтор: Владислав Кузьмин",
-    "postDate": "2026-12-06T19:40:11+00:00",
+    "post": "https://t.me/rr4pepper/118417",
+    "postText": "#янтарное@rr4pepper\n✅⭐🐡 Карп голый\n📌 Точка 83:145, клипса 35\n💧 Температура нормальная\n👤 Автор: Антоха поплавочник\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T10:56:20+00:00",
     "photos": [
-      "data/photos/Vlad_RR_4-1226-1.jpg",
-      "data/photos/Vlad_RR_4-1226-2.jpg",
-      "data/photos/Vlad_RR_4-1226-3.jpg",
-      "data/photos/Vlad_RR_4-1226-4.jpg"
+      "data/photos/rr4pepper-118417-1.jpg",
+      "data/photos/rr4pepper-118417-2.jpg",
+      "data/photos/rr4pepper-118417-3.jpg",
+      "data/photos/rr4pepper-118417-4.jpg",
+      "data/photos/rr4pepper-118417-5.jpg",
+      "data/photos/rr4pepper-118417-6.jpg"
     ],
     "addedAt": "2026-12-06"
   },
@@ -4250,6 +4252,31 @@
       "data/photos/rr4pepper-118403-3.jpg",
       "data/photos/rr4pepper-118403-4.jpg",
       "data/photos/rr4pepper-118403-5.jpg"
+    ],
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "komarinoe-ukleyka-81-90-tg-118413",
+    "water": "komarinoe",
+    "fish": "Уклейка",
+    "coord": "81:90",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118413",
+    "postText": "#комариное@rr4pepper\n⭐️ Уклейка Х6\n📌 Точка 81:90, глубина 18\n👤 Автор: ВитяРыбачок\n💬 Стоял на лягушку, поймал 6 трофов уклейки\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T10:55:20+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118413-1.jpg",
+      "data/photos/rr4pepper-118413-2.jpg",
+      "https://cdn4.telesco.pe/file/PyOG6JYPHYjxxWo0vPQMtnN_jaSlXo89Fu3Y58PYqeY3f_6sbk3z2ETtlgusK9-Qq5ONX0A28I6zEXTqxnloq1gJxH1VQNuu8Cv-vMOJyVmVDOXMFAl_9q7YKmn98VxSh8Oyk2UQYsuZMPu1T6SNvY8bYQ_yDUIuZ2OvaVnudVmtCp7YFtBAHDIljKMcTPwnSMId8ava9l5hUjt1Z_1ejM68Yp7xo_Ml8k-hJGPRMCCpyYkVyaYOjULJ0cs4TNEYfOsaF4shTLftWg6FjgshTeWAmeXELT9EWRtXqf-KeltRpM_RkEOAqy4-9eJ5yNixLXrmktJqQU1k-5EHvddvPA.jpg",
+      "https://cdn4.telesco.pe/file/meF0XbrNxCkF_Y53MNW8AUaHzzf1Tv_K35HQwcW_gCvkuDhs5QtI4UCfrhO-4e9h06tZEctUNAtFgoknfSQFbMZYyBRlz4rMVdsRZfl7Rc4mwVO6eu9Kqyemjni2fd_hyjACS7ueD_ik4d3rg7eXAgh7E1cnLkjxFXTcKFKwFn9LEQar0otHL4kLMfAfU9AlIONfqZcu5lTx8nfSXLIEnTDHAaKL4U5okIs7pxq3oyCvUGOuJhnYAHv_J9slqCa-9BUHNz77e5xFozejVsYW2h7W-fiYR6jh0amdQX-YXDXjmlcDEp3q6QKz4ip9VMCMdJ3vXr8DujNSpp8nMQyLrg.jpg"
     ],
     "addedAt": "2026-12-08"
   }
