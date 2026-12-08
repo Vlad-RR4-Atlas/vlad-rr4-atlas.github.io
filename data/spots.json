@@ -1632,22 +1632,23 @@
     "coord": "55:31",
     "place": null,
     "bait": null,
-    "groundbait": null,
+    "groundbait": "семена рапса, рубленый червь, глина, сушеные рачки, дрейссена, краб и мидии.",
     "clip": null,
     "note": null,
     "verified": false,
     "sources": [
-      "tg-vlad-rr-4"
+      "tg-vlad-rr-4",
+      "tg-rr4pepper"
     ],
-    "post": "https://t.me/Vlad_RR_4/1103",
+    "post": "https://t.me/rr4pepper/118523",
     "photos": [
-      "data/photos/Vlad_RR_4-1103-1.jpg",
-      "data/photos/Vlad_RR_4-1103-2.jpg",
-      "data/photos/Vlad_RR_4-1103-3.jpg",
-      "data/photos/Vlad_RR_4-1103-4.jpg"
+      "data/photos/rr4pepper-118523-1.jpg",
+      "data/photos/rr4pepper-118523-2.jpg",
+      "data/photos/rr4pepper-118523-3.jpg",
+      "data/photos/rr4pepper-118523-4.jpg"
     ],
-    "postText": "#Медвежье@vlad_rr_4\nТрофей⭐\nРыба🐟: Усач обыкновенный \nКоординаты🚩: 55:31\nКлипса📏; 17\nНаживка🪱:Личинка майского жука \nАвтор: CHEPYHG",
-    "postDate": "2026-11-24T11:43:13+00:00"
+    "postText": "#медвежье@rr4pepper\n⭐️🐡 Усач обыкновенный\n📌 Точка 55:31, клипса 17\n💬 Речной рак 14 + Краб и рыба 14 + Речной рак. Прикорм - семена рапса, рубленый червь, глина, сушеные рачки, дрейссена, краб и мидии.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T19:48:46+00:00"
   },
   {
     "id": "kuori-schuka-obyknovennaya-129-109-tg-1107",
