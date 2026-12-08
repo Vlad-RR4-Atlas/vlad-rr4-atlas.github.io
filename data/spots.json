@@ -4341,5 +4341,30 @@
       "data/photos/Vlad_RR_4-1239-6.jpg"
     ],
     "addedAt": "2026-12-08"
+  },
+  {
+    "id": "ahtuba-usach-korotkogolovyy-68-131-tg-118531",
+    "water": "ahtuba",
+    "fish": "Усач короткоголовый",
+    "coord": "68:131",
+    "place": null,
+    "bait": null,
+    "groundbait": "семена рапса, рубленый червь, глина, речной рак 16, дрейссена, речной рак.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118531",
+    "postText": "#ахтуба@rr4pepper\n✅⭐ Усач короткоголовый\n📌 Точка 68:131, клипса 17\n💬 Речной рак 14 + Краб и рыба 14 + Речной рак. Прикорм - семена рапса, рубленый червь, глина, речной рак 16, дрейссена, речной рак.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T19:54:23+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118531-1.jpg",
+      "data/photos/rr4pepper-118531-2.jpg",
+      "data/photos/rr4pepper-118531-3.jpg",
+      "data/photos/rr4pepper-118531-4.jpg"
+    ],
+    "addedAt": "2026-12-08"
   }
 ]
