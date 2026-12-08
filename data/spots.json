@@ -4366,5 +4366,31 @@
       "data/photos/rr4pepper-118531-4.jpg"
     ],
     "addedAt": "2026-12-08"
+  },
+  {
+    "id": "mednoe-ryba-55-61-tg-118550",
+    "water": "mednoe",
+    "fish": null,
+    "coord": "55:61",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая кукуруза, черная смородина 5/8, ежевика 8/12, черная смородина.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118550",
+    "postText": "#медное@rr4pepper\n💰 Фарм серебра 1 час\n📌 Точка 55:61, клипса 5\n💧 Температура нормальная\n💬 Черная смородина PopUp 15 + Черная смородина Фиолетовый + Черная смородина. Прикорм - молотая кукуруза, черная смородина 5/8, ежевика 8/12, черная смородина.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-08T20:05:36+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118550-1.jpg",
+      "data/photos/rr4pepper-118550-2.jpg",
+      "data/photos/rr4pepper-118550-3.jpg",
+      "data/photos/rr4pepper-118550-4.jpg",
+      "data/photos/rr4pepper-118550-5.jpg"
+    ],
+    "addedAt": "2026-12-08"
   }
 ]
