@@ -2827,17 +2827,17 @@
     "note": null,
     "verified": false,
     "sources": [
-      "tg-rr4pepper"
+      "tg-rr4pepper",
+      "tg-rr4fiching"
     ],
-    "post": "https://t.me/rr4pepper/116947",
-    "postText": "#лосиное@rr4pepper\n⭐️ Сомик канальный\n📌 Точка 98:93, клипса 31\n💬 Кусочки рыбы\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
-    "postDate": "2026-12-01T14:18:42+00:00",
+    "post": "https://t.me/rr4fiching/4711",
+    "postText": "#лосиное@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Окунь малоротый\n🗺 Точка клева: 98:93\n🎣 Скорость: 40\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-08T20:53:50+00:00",
     "photos": [
-      "data/photos/rr4pepper-116947-1.jpg",
-      "data/photos/rr4pepper-116947-2.jpg",
-      "data/photos/rr4pepper-116947-3.jpg",
-      "data/photos/rr4pepper-116947-4.jpg",
-      "data/photos/rr4pepper-116947-5.jpg"
+      "data/photos/rr4fiching-4711-1.jpg",
+      "data/photos/rr4fiching-4711-2.jpg",
+      "data/photos/rr4fiching-4711-3.jpg",
+      "data/photos/rr4fiching-4711-4.jpg"
     ],
     "addedAt": "2026-12-01"
   },
@@ -4470,6 +4470,55 @@
       "data/photos/rr4pepper-118561-3.jpg",
       "data/photos/rr4pepper-118561-4.jpg",
       "data/photos/rr4pepper-118561-5.jpg"
+    ],
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "vyunok-golavl-73-87-tg-4715",
+    "water": "vyunok",
+    "fish": "Голавль",
+    "coord": "73:87",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4715",
+    "postText": "#вьюнок@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Голавль\n🗺 Точка клева: 73:87\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-08T20:55:16+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4715-1.jpg",
+      "data/photos/rr4fiching-4715-2.jpg",
+      "data/photos/rr4fiching-4715-3.jpg"
+    ],
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "vyunok-ukleyka-91-112-tg-4718",
+    "water": "vyunok",
+    "fish": "Уклейка",
+    "coord": "91:112",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4718",
+    "postText": "#вьюнок@samsanFwT \n#трофей@samsanFwT\n\n🐟 Рыба: Уклейка\n🗺 Точка клева: 91:112\n🎣 Глубина: 20",
+    "postDate": "2026-12-08T20:56:48+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4718-1.jpg",
+      "https://cdn4.telesco.pe/file/hI9pv5AK0prISJmjM4GiOFFRNR7Qw1I9dqqL388w8cHlB-nd53vIfDdExyv_LhY97Du0mnaQYKHvQgLozvWw3Hos21KzlO1Qrq08t_2kVQhUP8xgX5iaShqpLd4qCIDiq9bWxqhYB-WEO24Bjm6t5mmtUaj2kSeOYGeqZVRL_BEAktfKv_PNm3RYyxXClM8GxJ-jkUVm7dUkS-3_Wbzu9CmoCVbasuOITJ0MShN0FljrUgz1D1eu5Iy5Gdxph0jHRQMNG-wqcdG4C1ge4pE-oiRWjV1E8eNkKMtzcNlU3CTXRMN4LYLZHbUGlKXdYZyOE4CO0yXRafaIe8WnojAC_Q.jpg",
+      "https://cdn4.telesco.pe/file/piMIk7VopokeMAFRjDOFW2d5JZez6NNsJvO6_o6jEptlVX8bpzb3GnAWSGPqRm-w1fxyTcHHfpNVM7qaoZyCKke59v_Sb0loMfwEGSTEuB4V3pM-ShSUiQFVA7RFUODnB5aVmjr-9USXFWy7RS_udsBnlACGJUZC7w94DIMB43V8glKHiW2VuJ6Vux41iY1G7wpE7rRLuqkuHn0JKDAOU4k0i6L0azD9aW14oAG8HztIaM_RTKITZjfL2F7m1MEjbzf8N1uaLTQSwjV1bk1Ue9dvV-STQC56HSmcWLoRz4uvHby6L9EyOYR8uzM4pYqJbL9fx75AS99e1qe59Ds2nw.jpg",
+      "https://cdn4.telesco.pe/file/u39V_qQrOGz4lpsvtQymmKbhKQnwbx0MvT4R78UD_tYRyrTdiv8RKIsjkD-HqQ2kMs1tEF-pOiiGKRVXyOz5f4hA1R0VuzF1CE0o1I54gFyqsgwisKs671Ux6iD0NkD_7A0G-Axi-FCQ5B-j0tF_7lhUIMHzcZUxQs2CBJB8u_IuqwhVONxCH631fs4EgmukvVga1oZ50UYdcHKWa10tg8FiXrm7S_8qdeLBsby4kGTHOFHWHqoooJlHn0c8sWqO2-daamsY01akgZtcRTS_rzmwPtNCYYkzIuADygsPwGZe_x5DKNl8IyKywN8AaIdJ-kcahFMlFhOuQ-2KezTr7A.jpg"
     ],
     "addedAt": "2026-12-08"
   }
