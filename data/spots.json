@@ -4583,5 +4583,30 @@
       "data/photos/rr4pepper-118648-6.jpg"
     ],
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": "medvezhe-gustera-79-77-tg-118656",
+    "water": "medvezhe",
+    "fish": "Густера",
+    "coord": "79:77",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотый горох, мотыль, мотыль 3, рубленый червь, опарыш, карамель.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118656",
+    "postText": "#медвежье@rr4pepper\n⭐️ Густера\n📌 Точка 79:77, клипса 17\n💬 Сладкая карамель 8 + Крем-брюле 8 + Сливки. Прикорм - молотый горох, мотыль, мотыль 3, рубленый червь, опарыш, карамель.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-09T04:51:56+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118656-1.jpg",
+      "data/photos/rr4pepper-118656-2.jpg",
+      "data/photos/rr4pepper-118656-3.jpg",
+      "data/photos/rr4pepper-118656-4.jpg"
+    ],
+    "addedAt": "2026-12-09"
   }
 ]
