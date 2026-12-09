@@ -4637,5 +4637,31 @@
       "data/photos/rr4pepper-118728-6.jpg"
     ],
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": "mednoe-karp-koi-kohaku-47-44-tg-118754",
+    "water": "mednoe",
+    "fish": "Карп кои Кохаку",
+    "coord": "47:44",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/118754",
+    "postText": "#медное@rr4pepper\n✅⭐🐡 Карп Кои Кохаку\n📌 Точка 47:44, клипса 18\n💧 Температура нормальная\n👤 Автор: Sinaloa\n💬 За 20 до етого поймал размотик думал цвет а там зеркалка обидно, а потом бац и кто-то красавец!\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-09T15:36:27+00:00",
+    "photos": [
+      "data/photos/rr4pepper-118754-1.jpg",
+      "data/photos/rr4pepper-118754-2.jpg",
+      "data/photos/rr4pepper-118754-3.jpg",
+      "data/photos/rr4pepper-118754-4.jpg",
+      "data/photos/rr4pepper-118754-5.jpg"
+    ],
+    "addedAt": "2026-12-09"
   }
 ]
