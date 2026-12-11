@@ -4944,5 +4944,102 @@
       "data/photos/rr4pepper-119127-6.jpg"
     ],
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "medvezhe-karp-cheshuychatyy-55-63-tg-4750",
+    "water": "medvezhe",
+    "fish": "Карп чешуйчатый",
+    "coord": "55:63",
+    "place": null,
+    "bait": null,
+    "groundbait": "Ловил без прикорма",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4750",
+    "postText": "#медвежье@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Карп чешуйчатый\n🗺 Точка клева: 55:63\n🎣 Клипса: 22 м\n🌡 Температура: нормальная\n🪣 Прикорм: Ловил без прикорма\n\n💬 Комментарий: Онли высед, ловите лучше с прикормом\n\n👤 Автор: amok58\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-11T21:21:59+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4750-1.jpg",
+      "data/photos/rr4fiching-4750-2.jpg",
+      "data/photos/rr4fiching-4750-3.jpg",
+      "data/photos/rr4fiching-4750-4.jpg"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "sura-zhereh-29-98-tg-4754",
+    "water": "sura",
+    "fish": "Жерех",
+    "coord": "29:98",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4754",
+    "postText": "#сура@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Жерех\n🗺 Точка клева: 29:98\n🎣 Скорость: 50\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-11T21:24:33+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4754-1.jpg",
+      "data/photos/rr4fiching-4754-2.jpg",
+      "data/photos/rr4fiching-4754-3.jpg"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "kuori-ryapushka-120-113-tg-4761",
+    "water": "kuori",
+    "fish": "Ряпушка",
+    "coord": "120:113",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4761",
+    "postText": "#куори@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Ряпушка\n🗺 Точка клева: 120:113\n🎣 Клипса/глубина: 15/150\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-11T21:27:56+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4761-1.jpg",
+      "https://cdn4.telesco.pe/file/k3f2M-ygsgP5_ibsmr95jf53sC_e5LXPfmaGsX0tV54jYCz_KsC7MknLcWX4P_oZhDCL74GDKBI-Cfqu7twtVgWmJgeVtZW0wj3qN6zYHVcn9MIF6mcBWihXdJMJauBpOsA8SZiwWc0-XtxfzsYNe3TMyN6VJHXFIxlIhr962rCWj44u0c7cLeyLmK9I_d3_lxX2kn3Hengt82bQ2_kjaSgraCoGGY-u_OxpfvSYopKlAjB8547OYUhEwB5m_Kyf1rse2nvf3cgbObCvEPwCZG3cpNhBvvsq4HQesZWPj4xZmG96dIPKrzj88vm31Uw3HJIIFbPcSsD0484_mCzNEQ.jpg",
+      "https://cdn4.telesco.pe/file/WJ05imXRdzhMEipBJTuuH8G9mAo3PkCCS07RJoLTzP-iuTZhFQv7ujr5udyZ2By5_Su4vwL1DQdkHmNzYFP_78Tw9IZD7AG2RFi-RieUQ5f3cNVfuNM-Ub2K6m-DNl4nr7uDeQ2z5Gj9nBTzk-qn-cs42JCNh-sCJvcKh0F-J-_FJiI5ku2CtnhOctO11yFgHbWyEQObE_9JqmpXOYXvXeI5U5DizKamj-V-UuUd_EFkel-mE8I50ZlNJ0K9I1L6R66gc0wK3GpCWh-uiCRAcOnUUlZSSLyYmylb1OKk19RTmVbPI7XvwNZ2cs-itCI23UTQJ5jDjTchjqk6SNQ9Lw.jpg"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "kuori-paliya-obyknovennaya-103-112-tg-4764",
+    "water": "kuori",
+    "fish": "Палия обыкновенная",
+    "coord": "103:112",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4764",
+    "postText": "#куори@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Палия обыкновенная \n🗺 Точка клева: 103:112\n🎣 Клипса: 35\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-11T21:29:10+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/ar8Udbdr2XUii935Fs0JZrzOHd2SKemqP_xfKBSPItd66SHIUsVMbg0ZHK3FX1QcMCUfBWs3Q9HQqa-Ofm98kUa_5t7ogToIY_oei035l9cjeJLuze9CGHk1fE2aDIKjz18bfb0FBGbHJ96xaQqElzmnidGjXwbGG5PwMmqsiVttwmiedlmK-WLsEQT4JfyOKdQIejTlQf54zTiOBhSwe-QLgXaJVBAmk7XoekAB2NhF5Om5WhpPL48K3f5XGkorAD6Yq7Bn20ltgLg1w3uvl2MxnzzEeFxQI_JL54VmyZea5AcMvzpadZFYR8aWvLdvoxVszQmPLgZthk9im3vxTQ.jpg",
+      "https://cdn4.telesco.pe/file/UWa80elgFEK8NS0CS1RQbJ16ndejMbLEMiDSdtPKaj-TUaUeBuf5a461W2wk8GZohldSkKuraRgQa1tHwIe2IaU4Bcd4kI_leLxTUMYf28WWJ-r9XUWJguYb3WkBUHZB2nHZfE7WNvysT61aJ8QqlX-sZKmn9yuE0gABLlpcfZs4jmRA-ezgbEee61vzX2s5u-UXjzp04MgNMQM6bkS5JRykPwxXAhw4Z2utKxaOkfbDr8lyxEzT76ilDIZ2Twr44tHfosFBRag2d5sffBxji0PXUJrJJMrOkCKu0eZk3uuvJxs8pSm137NVM3CtGR8AOs-fmwg-au_EsOZCCEuaVw.jpg",
+      "https://cdn4.telesco.pe/file/GI6HMtBjnN0CJ3hsyIpircqfdTrcR2p3Svp8IoIZ5Bg7UKC9sAuYg0YyEB1I8op8mieLp29jGaO1G6pBHUnvhaG0KQ_P77I0C3MfgZYPCM7w-pzz_cVZPemcJWObUffKbRFDqrkK0ZW66MExuETx4YSjUlY56-VY4We9HGShOxmj95PMaKrpfrj2EsNXgOEF2eyfP7c2je258_n1A429CtwAyWbPuSRPk0E8MvTdfeZLFw-ZsEDjpbvJYy8nDVzW5PUbC9niO3aqXU55ovLCD30-ylNBUjWro7h7Xxu81Sy0yhJ3jYZpMWGD3wwpCBfe8mES7vE3qvl6LBBtJQi9mQ.jpg"
+    ],
+    "addedAt": "2026-12-11"
   }
 ]
