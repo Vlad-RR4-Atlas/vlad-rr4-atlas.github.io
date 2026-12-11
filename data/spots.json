@@ -5082,9 +5082,35 @@
     "postText": "#комариное@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Лягушка\n🗺 Точка клева: 92:56\n🎣 Клипса: 5\n\n✍️ Предложить пост\n⚡️ Барахолка",
     "postDate": "2026-12-11T21:32:01+00:00",
     "photos": [
-      "https://cdn4.telesco.pe/file/kVEvHE5eMKRJ-pnP9lWCWg55tDdK4vw4fHKcskdmfeXg6NhJR8vc0e23F8o_kG2j8O_Tnd32sVDeEX9aswi1IdGtu0pRyehFl0gbrkYTOoTEh912oOFe0FV-CrF88AqMqRgttvYth0YmTKTXizVlKnitbjutlKN98d51jdk87If34Qw9jg-UTnLkOWJNbrnihYF5Qu6L9upeKSbzK1vzKuQTnUyvzU7tWDG3Q20XR6xfauChO5Lu_d7TaUgSneCF5kWQ_P5bj5CWN6yKQ8zHJPAlFQ8eWNYsilBJuKrtrcxgjsJwFnBIVWYjdJAS50jn2lZtU3Hz5-oW7uMOL1aYeg.jpg",
-      "https://cdn4.telesco.pe/file/AEj5ukUN-wGC9630sSibkxoGYAc7bDM1hlCheDYdnYPtxXTwapr8Y3Fl37cscCWddUXBKc5eo6gO3a070TOudFO4gRkUNw1yDDm_PFB6XbHQCOiVLn_QRdboB-1YITq26NzFLO1aVDj9r6sn2WHVnOAElO9ZshLb1gRDyscr7nrMttkpUY1SGjbiUYSHinFejMK7s6iWiGvfxMgwKa3XWLQjIzcbRkK_sZpAIG3gxJyaN39eyMwihPtp9DxHUSTtkGQgIYlfOxHn3d0FD1syuhNzEQJNfnkA6Ip20efIIK1G8QRdssVqA4hMaTeDHXzP-wHc50FwgltgWJ1uo_IZiw.jpg",
-      "https://cdn4.telesco.pe/file/BqB73vlL9SqyVkOvA5Iz6-BZhZPtOfKWl3MtWxJyFYt4aK7gxOw-IxvWM26GwaSXSBFp_Z8BiZ_85q-XSPlqW2-K5X5ymnsI6FFLzk9OEbUGgHHTSe-_aJ9J5s9jeihGWAB7Gud5C-FlfsXIpuwD3gdykG9XmNVq07YE_iYfUOL3ASm5myJ1rNG0K7rZXiIvNh56ej-5_W0bImOCvpDrEySgtr5ZRf5KwBWVpMtCQdnlNyvwWHd_DDH73wxUx3nZeFSxoix7FfdU3FKn8qg_KIAJ8njm2QsysgFO-eC9FE1g3gCd3O7pjmjnl0Xu6eX7DOkiunjO9J3edbSlBVrBcg.jpg"
+      "data/photos/rr4fiching-4770-1.jpg",
+      "data/photos/rr4fiching-4770-2.jpg",
+      "data/photos/rr4fiching-4770-3.jpg"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "ahtuba-ryba-63-133-tg-119206",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "63:133",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119206",
+    "postText": "#ахтуба@rr4pepper\n⭐️ Шемая каспийская\n📌 Точка 63:133, глубина 100\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-11T21:56:16+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119206-1.jpg",
+      "data/photos/rr4pepper-119206-2.jpg",
+      "data/photos/rr4pepper-119206-3.jpg",
+      "data/photos/rr4pepper-119206-4.jpg",
+      "data/photos/rr4pepper-119206-5.jpg"
     ],
     "addedAt": "2026-12-11"
   }
