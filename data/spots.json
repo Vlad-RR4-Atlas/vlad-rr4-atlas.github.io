@@ -4838,5 +4838,32 @@
       "data/photos/rr4pepper-119074-4.jpg"
     ],
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "yantarnoe-karp-169-83-tg-119078",
+    "water": "yantarnoe",
+    "fish": "Карп",
+    "coord": "169:83",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая кукуруза, лосось и пряности 16 (дробл), лосось и тунец 3/6, черный перец и рыба 16 (дробл), лосось.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119078",
+    "postText": "#янтарное@rr4pepper\n✅⭐️ Карпы обычные и призраки\n📌 Точка 169:83, клипса 35\n💧 Температура повышенная\n💬 Черный перец и рыба 25 + Лосось и пряности Soluble 20 + Пикантный лосось. Прикорм - молотая кукуруза, лосось и пряности 16 (дробл), лосось и тунец 3/6, черный перец и рыба 16 (дробл), лосось.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-11T13:54:15+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119078-1.jpg",
+      "data/photos/rr4pepper-119078-2.jpg",
+      "data/photos/rr4pepper-119078-3.jpg",
+      "data/photos/rr4pepper-119078-4.jpg",
+      "data/photos/rr4pepper-119078-5.jpg",
+      "data/photos/rr4pepper-119078-6.jpg"
+    ],
+    "addedAt": "2026-12-11"
   }
 ]
