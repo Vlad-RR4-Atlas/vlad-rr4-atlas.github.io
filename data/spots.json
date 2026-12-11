@@ -4785,5 +4785,32 @@
       "data/photos/rr4pepper-118980-6.jpg"
     ],
     "addedAt": "2026-12-10"
+  },
+  {
+    "id": "mednoe-karp-66-55-tg-119028",
+    "water": "mednoe",
+    "fish": "Карп",
+    "coord": "66:55",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119028",
+    "postText": "Под афк фарм пойдёт. Не пулемёт. Самое то под киношечку.\n\n#медное@rr4pepper\n✅ Карпы Динкенбюльские\n📌 Точка 66:55, клипса 11\n💧 Температура нормальная",
+    "postDate": "2026-12-11T01:26:58+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119028-1.jpg",
+      "data/photos/rr4pepper-119028-2.jpg",
+      "data/photos/rr4pepper-119028-3.jpg",
+      "data/photos/rr4pepper-119028-4.jpg",
+      "data/photos/rr4pepper-119028-5.jpg",
+      "data/photos/rr4pepper-119028-6.jpg"
+    ],
+    "addedAt": "2026-12-11"
   }
 ]
