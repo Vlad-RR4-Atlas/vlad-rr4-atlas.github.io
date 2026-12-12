@@ -5139,5 +5139,55 @@
       "data/photos/Vlad_RR_4-1255-5.jpg"
     ],
     "addedAt": "2026-12-12"
+  },
+  {
+    "id": "mednoe-karp-cheshuychatyy-55-61-tg-1260",
+    "water": "mednoe",
+    "fish": "Карп чешуйчатый",
+    "coord": "55:61",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1260",
+    "postText": "#медное@vlad_rr_4 \nФарм\nРыба🐟: Карасекарп, Карп чешуйчатый \nКоординаты🚩: 55:61\nКлипса📏: 5\nНаживка🪱:\nSmart Boilies Смесь специй PopUp 12\nOld Pal Пряности\nДип🍊: Mad Mayers Дьявольски Жгучий \nВремя ловли⏱: 1 час\nСадок💵: 880 монет\nАвтор: 2post",
+    "postDate": "2026-12-12T11:53:13+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1260-1.jpg",
+      "data/photos/Vlad_RR_4-1260-2.jpg",
+      "data/photos/Vlad_RR_4-1260-3.jpg",
+      "data/photos/Vlad_RR_4-1260-4.jpg"
+    ],
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "mednoe-karasekarp-55-61-tg-1260",
+    "water": "mednoe",
+    "fish": "Карасекарп",
+    "coord": "55:61",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1260",
+    "postText": "#медное@vlad_rr_4 \nФарм\nРыба🐟: Карасекарп, Карп чешуйчатый \nКоординаты🚩: 55:61\nКлипса📏: 5\nНаживка🪱:\nSmart Boilies Смесь специй PopUp 12\nOld Pal Пряности\nДип🍊: Mad Mayers Дьявольски Жгучий \nВремя ловли⏱: 1 час\nСадок💵: 880 монет\nАвтор: 2post",
+    "postDate": "2026-12-12T11:53:13+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1260-1.jpg",
+      "data/photos/Vlad_RR_4-1260-2.jpg",
+      "data/photos/Vlad_RR_4-1260-3.jpg",
+      "data/photos/Vlad_RR_4-1260-4.jpg"
+    ],
+    "addedAt": "2026-12-12"
   }
 ]
