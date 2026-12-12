@@ -5277,5 +5277,29 @@
       "data/photos/rr4pepper-119270-6.jpg"
     ],
     "addedAt": "2026-12-12"
+  },
+  {
+    "id": "nizhnyaya-tunguska-harius-138-157-tg-1268",
+    "water": "nizhnyaya-tunguska",
+    "fish": "Хариус",
+    "coord": "138:157",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1268",
+    "postText": "#нижняятунгуска@vlad_rr_4 Фарм/Трофей ⭐️\nРыба🐟: Форель ручьевая⭐️, Ленок острорылый, Хариусы\nКоординаты🚩: 138:157 Проводка📏: Рысканье\nНаживка🪱: Ylin-Uistin Orig Popper 4-F006\nВремя ловли⏱️: 1 час 40 минут\nСадок💵: 1362 монеты\nАвтор: 2post",
+    "postDate": "2026-12-12T15:08:30+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1268-1.jpg",
+      "data/photos/Vlad_RR_4-1268-2.jpg",
+      "data/photos/Vlad_RR_4-1268-3.jpg"
+    ],
+    "addedAt": "2026-12-12"
   }
 ]
