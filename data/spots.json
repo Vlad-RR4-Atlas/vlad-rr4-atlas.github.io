@@ -5113,5 +5113,31 @@
       "data/photos/rr4pepper-119206-5.jpg"
     ],
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "staryy-ostrog-lesch-27-27-tg-1255",
+    "water": "staryy-ostrog",
+    "fish": "Лещ",
+    "coord": "27:27",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1255",
+    "postText": "#СтарыйОстрог@vlad_rr4 \nТрофей⭐️\nРыба🐟: Лещь\nКоординаты🚩: 27:27\nКлипса📏:8\nНаживка🪱: тесто чесночное \nАвтор: Yem4k",
+    "postDate": "2026-12-12T10:43:57+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1255-1.jpg",
+      "data/photos/Vlad_RR_4-1255-2.jpg",
+      "data/photos/Vlad_RR_4-1255-3.jpg",
+      "data/photos/Vlad_RR_4-1255-4.jpg",
+      "data/photos/Vlad_RR_4-1255-5.jpg"
+    ],
+    "addedAt": "2026-12-12"
   }
 ]
