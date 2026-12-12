@@ -5401,5 +5401,27 @@
       "data/photos/rr4fiching-4788-3.jpg"
     ],
     "addedAt": "2026-12-12"
+  },
+  {
+    "id": "komarinoe-ryba-53-85-tg-1280",
+    "water": "komarinoe",
+    "fish": null,
+    "coord": "53:85",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1280",
+    "postText": "#комариное@vlad_rr_4\nТрофей⭐️\nРыба🐟: ротан\nКоординаты🚩: 53:85\nСпуск📏: 70-80\nНаживка🪱: Выползок \nАвтор: Вечеслалович",
+    "postDate": "2026-12-12T17:57:09+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1280-1.jpg"
+    ],
+    "addedAt": "2026-12-12"
   }
 ]
