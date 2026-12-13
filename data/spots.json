@@ -5660,5 +5660,31 @@
       "data/photos/rr4pepper-119537-6.jpg"
     ],
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "mednoe-lin-kvolsdorfskiy-67-59-tg-119557",
+    "water": "mednoe",
+    "fish": "Линь квольсдорфский",
+    "coord": "67:59",
+    "place": null,
+    "bait": null,
+    "groundbait": "ржаные отруби, черная смородина 10 (дробл), черная смородина popup 10 (дробл), черная смородина 5/8, черная смородина.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119557",
+    "postText": "#медное@rr4pepper\n⭐️ Линь Квольсдорфский\n📌 Точка 67:59, клипса 6\n💧 Температура нормальная\n💬 Черная смородина PopUp 15 + Черная смородина Желтый + Черная смородина. Прикорм - ржаные отруби, черная смородина 10 (дробл), черная смородина popup 10 (дробл), черная смородина 5/8, черная смородина.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-13T16:24:52+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119557-1.jpg",
+      "data/photos/rr4pepper-119557-2.jpg",
+      "data/photos/rr4pepper-119557-3.jpg",
+      "data/photos/rr4pepper-119557-4.jpg",
+      "data/photos/rr4pepper-119557-5.jpg"
+    ],
+    "addedAt": "2026-12-13"
   }
 ]
