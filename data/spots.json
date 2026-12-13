@@ -5633,5 +5633,32 @@
       "data/photos/Vlad_RR_4-1285-3.jpg"
     ],
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "komarinoe-karp-koi-midori-goi-73-77-tg-119537",
+    "water": "komarinoe",
+    "fish": "Карп кои Мидори-гои",
+    "coord": "73:77",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая кукуруза, малиновый джем 8/12/16, свежая малина popup 10 (дробл), малина.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119537",
+    "postText": "#комариное@rr4pepper\n✅✅ Карп Кои Мидори-гои\n📌 Точка 73:77, клипса 17\n💬 Свежая малина PopUp 20 + Свежая малина PopUp 10 + Малиновый крем. Прикорм - молотая кукуруза, малиновый джем 8/12/16, свежая малина popup 10 (дробл), малина.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-13T16:12:31+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119537-1.jpg",
+      "data/photos/rr4pepper-119537-2.jpg",
+      "data/photos/rr4pepper-119537-3.jpg",
+      "data/photos/rr4pepper-119537-4.jpg",
+      "data/photos/rr4pepper-119537-5.jpg",
+      "data/photos/rr4pepper-119537-6.jpg"
+    ],
+    "addedAt": "2026-12-13"
   }
 ]
