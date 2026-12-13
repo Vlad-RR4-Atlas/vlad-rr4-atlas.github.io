@@ -5686,5 +5686,30 @@
       "data/photos/rr4pepper-119557-5.jpg"
     ],
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "vyunok-gustera-106-99-tg-1288",
+    "water": "vyunok",
+    "fish": "Густера",
+    "coord": "106:99",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1288",
+    "postText": "#вьюнок@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Густера\nКоординаты🚩: 106:99\nКлипса📏: 10\nНаживка🪱: Old Pal Крем-брюле 8 \nOld pal Кармель 8\nДип🍊: Old Pal Сливки\nАвтор: 2post",
+    "postDate": "2026-12-13T17:10:52+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1288-1.jpg",
+      "data/photos/Vlad_RR_4-1288-2.jpg",
+      "data/photos/Vlad_RR_4-1288-3.jpg",
+      "data/photos/Vlad_RR_4-1288-4.jpg"
+    ],
+    "addedAt": "2026-12-13"
   }
 ]
