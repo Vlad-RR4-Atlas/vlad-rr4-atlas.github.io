@@ -5737,5 +5737,29 @@
       "data/photos/rr4pepper-119659-5.jpg"
     ],
     "addedAt": "2026-12-14"
+  },
+  {
+    "id": "nizhnyaya-tunguska-harius-138-133-tg-1292",
+    "water": "nizhnyaya-tunguska",
+    "fish": "Хариус",
+    "coord": "138:133",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1292",
+    "postText": "#нижняятунгуска@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Хариус западносибирский \nКоординаты🚩: 138:133\nСкорость📏: 50+шифт, рысканье\nНаживка🪱: Ylin-Uistin Orig Popper 4-F006\nАвтор: Liron142",
+    "postDate": "2026-12-14T17:59:02+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1292-1.jpg",
+      "data/photos/Vlad_RR_4-1292-2.jpg",
+      "data/photos/Vlad_RR_4-1292-3.jpg"
+    ],
+    "addedAt": "2026-12-14"
   }
 ]
