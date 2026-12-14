@@ -5711,5 +5711,31 @@
       "data/photos/Vlad_RR_4-1288-4.jpg"
     ],
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "mednoe-ryba-55-60-tg-119659",
+    "water": "mednoe",
+    "fish": null,
+    "coord": "55:60",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119659",
+    "postText": "#медное@rr4pepper\n💰 Фарм серебра\n📌 Точка 55:60, клипса 5\n💧 Температура нормальная\n👤 Автор: FaStRiXe\n💬 каким то махом сделал прикорм со сливками и дало даже лучше чем со стандартным прикормом\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-14T13:25:42+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119659-1.jpg",
+      "data/photos/rr4pepper-119659-2.jpg",
+      "data/photos/rr4pepper-119659-3.jpg",
+      "data/photos/rr4pepper-119659-4.jpg",
+      "data/photos/rr4pepper-119659-5.jpg"
+    ],
+    "addedAt": "2026-12-14"
   }
 ]
