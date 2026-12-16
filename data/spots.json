@@ -5864,5 +5864,30 @@
       "data/photos/rr4fiching-4938-3.jpg"
     ],
     "addedAt": "2026-12-14"
+  },
+  {
+    "id": "volhov-schuka-obyknovennaya-105-92-tg-119936",
+    "water": "volhov",
+    "fish": "Щука обыкновенная",
+    "coord": "105:92",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119936",
+    "postText": "#волхов@rr4pepper\n✅🐡 Щука обыкновенная\n📌 Точка 105:92, клипса 8\n💬 Живцовый золотой карась\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-16T09:34:03+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119936-1.jpg",
+      "data/photos/rr4pepper-119936-2.jpg",
+      "data/photos/rr4pepper-119936-3.jpg",
+      "data/photos/rr4pepper-119936-4.jpg"
+    ],
+    "addedAt": "2026-12-16"
   }
 ]
