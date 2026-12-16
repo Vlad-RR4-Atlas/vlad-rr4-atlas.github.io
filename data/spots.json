@@ -3932,10 +3932,10 @@
     "photos": [
       "data/photos/rr4pepper-119990-1.jpg",
       "data/photos/rr4pepper-119990-2.jpg",
-      "https://cdn4.telesco.pe/file/uXaPhS0yXJBpv9CiR3oXRVW1v6-kims0QsuZAvqBdlC9v0UmzYF4Gk2-nqWeGrmeSNeDtmrNFfN7G5AjfIdiMMVR-un8Styj3cQV7YL5UOtG5-nGjYkHxoHzacs0qum_eh2H5mXIEbZ4jebzfQuPKUUZNuZHSiTbJdIbe3a_8o6plSQzntsUtDLQiZaOUmB8qrnqHZgIprU0n8cLXv9itY3YEQOYDgUl_XUxh7f4eizCD9-gMoNnRGaPeAivP9S-JDK_GjLBY4cphsvUyZBjhqW3MAFCuVyeuygAs7dCd1baprYIOPKEE5oJF_xtYssanXyOjp17wETyhmezwE0rlw.jpg",
-      "https://cdn4.telesco.pe/file/ep6NSe-9Pha2V0TzL9w7MCCbjmnQOzJloMjc-wdoR2DGRT-ZhIU7vSYic3vPe52n6B1dB8j1h1JqvjjZxnRyqoNx6fH-D-DHanETKKfpBGsPszouCui9C2KWD2MIseoLd99egp1uiCi1kY1eRY4yJiz5XfR2xi8BZV7HAgTzjj23rs5CL6avrRqKGsiYmUoZu0nPWzWaNAOVhbcwUIwSqcOm3Q0UQ7z1P-rEQCaDEnPPn9pdr3kLVM_hDGX5MWXfFYGjLJ_dPXHma6zFiTdjPcGFnOubbm2i9sFapdFz2INo3zrNVkRmEv8HoNRpvdGtR8TRT0EPa1ZOegB4PQpfNA.jpg",
-      "https://cdn4.telesco.pe/file/F20Im_kbORRtLynygkmeiiulRpv6wAmKaa6jKF6_n-DvYEP-eFtH9gYOt3LCMafwxiDfSOdHNeqr4V8OizpSE-qBy-eM23keFelOaX6x_rB54q6fdi0b8Aip8cYqxso5vIX1qPT7-Roy79QuhWQ6fZfmFJkBOx7jZeqbi_AAtgviBQwLza0jn_d2Jq1vHRkRk2xL0fOFXL1Vx_RSH6zwXImGJL2LnPm-4oH_-TxDQLvBqyQuvQZH5gXoq2lNkwegga7v9YRHyuOXwjIOYCTmWAY3uOxWudS1iVmdEJ_yQLEbNCdfI31qh2FCjm84b5FZznLWejSwMI5t0YR1ThmDQw.jpg",
-      "https://cdn4.telesco.pe/file/cAaIwUTXdR2ouk8-g4QUIH54Ybs1oiu0NC-snAKPE9rdLIC8kgfgS2vPLldByxdWJbbFOuP8bXDqMeINhlYsgiNgXLms2979AAEJfDLDe2sKgSGTnhfyxBLWR7VDJ7gqmiRW478HTgArj1O5RKSCYpNZINh5A3Mi7fr1bv1INSKe4RieaWXm5UD0xlPmvAQy9_LWPAXPhdFlXLRYnBtkUvq7LRQ0I5D1FoiGB-Kk9_W83lHNgNSFdDuKhdcFBM_jVpLbcc9tTzB0x7PLSEpc1drztGcplYUmclRWdMPMSEN7br5HIRf5Q2pbmvMFR4pX_SSCJvUxAaqLGZZVoDJ9FQ.jpg"
+      "data/photos/rr4pepper-119990-3.jpg",
+      "data/photos/rr4pepper-119990-4.jpg",
+      "data/photos/rr4pepper-119990-5.jpg",
+      "data/photos/rr4pepper-119990-6.jpg"
     ],
     "addedAt": "2026-12-06"
   },
@@ -5890,6 +5890,31 @@
       "data/photos/rr4pepper-119936-2.jpg",
       "data/photos/rr4pepper-119936-3.jpg",
       "data/photos/rr4pepper-119936-4.jpg"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "ahtuba-ryba-147-23-tg-119996",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "147:23",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/119996",
+    "postText": "#ахтуба@rr4pepper\n✅✅ Севрюга, Шип\n📌 Точка 147:23, клипса 22\n💬 Рак шея и личинка майки\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-16T16:34:59+00:00",
+    "photos": [
+      "data/photos/rr4pepper-119996-1.jpg",
+      "data/photos/rr4pepper-119996-2.jpg",
+      "data/photos/rr4pepper-119996-3.jpg",
+      "data/photos/rr4pepper-119996-4.jpg"
     ],
     "addedAt": "2026-12-16"
   }
