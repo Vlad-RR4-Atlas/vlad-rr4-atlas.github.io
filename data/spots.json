@@ -5917,5 +5917,58 @@
       "data/photos/rr4pepper-119996-4.jpg"
     ],
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": "yama-usach-271-157-tg-120018",
+    "water": "yama",
+    "fish": "Усач",
+    "coord": "271:157",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120018",
+    "postText": "#яма@rr4pepper\n⭐️ Голец сибирский-усач\n📌 Точка 271:157, глубина 200\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-16T16:47:14+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120018-1.jpg",
+      "data/photos/rr4pepper-120018-2.jpg",
+      "data/photos/rr4pepper-120018-3.jpg",
+      "data/photos/rr4pepper-120018-4.jpg",
+      "data/photos/rr4pepper-120018-5.jpg"
+    ],
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "ahtuba-lesch-68-131-tg-120023",
+    "water": "ahtuba",
+    "fish": "Лещ",
+    "coord": "68:131",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотая перловка, опарыш, кастер, вареное пшено, рубленый червь, анисовое масло.",
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120023",
+    "postText": "#ахтуба@rr4pepper\n⭐️ Лещ восточный\n📌 Точка 68:131, клипса 18\n💬 Тесто творожное. Прикорм - молотая перловка, опарыш, кастер, вареное пшено, рубленый червь, анисовое масло.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-16T16:50:33+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120023-1.jpg",
+      "data/photos/rr4pepper-120023-2.jpg",
+      "data/photos/rr4pepper-120023-3.jpg",
+      "https://cdn4.telesco.pe/file/ttsNR4xNh2wPaCbGTVdQG_HYX7cEJTyvbJNg9LmWBwXtCbZB6G2WKkhvBBDQd42gF1_FyI5jS64OlH21-_aLsaQTNNSR-34crWPblelTdk88_hUx8nBPK7Odi9tTRle1qm1GWFx-g-B7z4bivSrfisdKo_c06HVC1hQpKWLQH9z4_0EHujKF0ELiJAxaOoZEH6Zp0mUtgYxetHiTBA3mVfvN2ZsZEYhm5MrVkzcH0-CU9TYQVa4cHEjefRtS1w-3qMyegrcyHqNfg6mzrkLFue1iQxEuDQI1Dn4rwjas18IEo5VxVEQ4y0P53L8bkAvgjjoBbRA12ER4dZpK2Vut1w.jpg",
+      "https://cdn4.telesco.pe/file/EQKZQ7w3JUJqRkQM6gGBaeuwdlYC-2tSu8SNqk1L_lTpqqoKuVkAMr1e_NEqe2JMPuF9s-0vZXUQHTOzfAkxAnzKc0K0LFNbL96ptqVNB1OI85io_ZeR_k3M87eTWsC5THRFU9H8GLW6c1JbFxIzvjBITq8PkpyDmxb74fR878b0xAwwTNJCRIx_aQheloTEzesILhGy3s4j1JmlgG0Tnqylk0h7HPhOIXGGKSec2ed9jb8oe_rFlHsZ4xbmZkSmhWrg5mRMlFUj9hzd-hop0D-v6smiIV3vaS0wGzcVRgacebH3GTr5zCDeWLzQQBbWfSyRzOPZCJuFJ-myI8YYmw.jpg",
+      "https://cdn4.telesco.pe/file/Q8-HMkg2PjzlYIaRGAeuHNdOWDu3yDmFuKBXms8zZNmv2TpJ-eqRXXNotrIzzKTZobBu10BW8i1vYOy1VE8N59jtRv6fe1Yu72-ZT5WKaEKDVPC2oKJAkbEn06yx_2A8ZAkEmRJ83zSIr0cFu1CVKS8o3nQBNjtZY6K4DEovuKeifqjMLttfr4lK_-pIhg0vqq4NmCdnwG5D49Lp-9sTGurNv5nPHhOKFnJuDxy1zx4nZ7DKPS-Ph1aYdt2qsZld8XsprS3ABWziFOCm3wkxQ3tvNu_s0YtiFz1hHZZbD8E4-7uGzMbsJqnV_LBx5vS2EZ5XHJxdoNWcgwDJflOVcQ.jpg"
+    ],
+    "addedAt": "2026-12-16"
   }
 ]
