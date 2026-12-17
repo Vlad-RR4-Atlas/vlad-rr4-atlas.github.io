@@ -6018,5 +6018,31 @@
       "data/photos/Vlad_RR_4-1305-4.jpg"
     ],
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "belaya-ryba-73-47-tg-120133",
+    "water": "belaya",
+    "fish": null,
+    "coord": "73:47",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120133",
+    "postText": "#белая@rr4pepper\n⭐🐡 Форель ручьевая\n📌 Точка 73:47, скорость 30\n👤 Автор: Skepticism_1\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-17T10:19:42+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120133-1.jpg",
+      "data/photos/rr4pepper-120133-2.jpg",
+      "data/photos/rr4pepper-120133-3.jpg",
+      "data/photos/rr4pepper-120133-4.jpg",
+      "data/photos/rr4pepper-120133-5.jpg"
+    ],
+    "addedAt": "2026-12-17"
   }
 ]
