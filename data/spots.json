@@ -6071,5 +6071,55 @@
       "data/photos/rr4pepper-120150-6.jpg"
     ],
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "losinoe-ryba-104-94-tg-1309",
+    "water": "losinoe",
+    "fish": null,
+    "coord": "104:94",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1309",
+    "postText": "#лосиное@vlad_rr_4\nТрофей⭐️\nРыба🐟: Окунь белый \nКоординаты🚩: 104:94\nПроводка📏: Джиг ступенька\nНаживка🪱: Texas Lures Perfect Craw 3.5 008\nАвтор: Yem4k",
+    "postDate": "2026-12-17T13:24:42+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1309-1.jpg",
+      "data/photos/Vlad_RR_4-1309-2.jpg",
+      "data/photos/Vlad_RR_4-1309-3.jpg",
+      "data/photos/Vlad_RR_4-1309-4.jpg"
+    ],
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "nizhnyaya-tunguska-ryba-138-155-tg-1313",
+    "water": "nizhnyaya-tunguska",
+    "fish": null,
+    "coord": "138:155",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1313",
+    "postText": "#нижняятунгуска@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Форель ручьевая \nКоординаты🚩: 138:155\nСкорость📏: 50+шифт, рысканье\nНаживка🪱: Ylin-Uistin Orig Popper 4-F006",
+    "postDate": "2026-12-17T13:29:41+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1313-1.jpg",
+      "data/photos/Vlad_RR_4-1313-2.jpg",
+      "data/photos/Vlad_RR_4-1313-3.jpg",
+      "data/photos/Vlad_RR_4-1313-4.jpg"
+    ],
+    "addedAt": "2026-12-17"
   }
 ]
