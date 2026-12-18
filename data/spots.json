@@ -6195,5 +6195,31 @@
       "data/photos/rr4fiching-4984-3.jpg"
     ],
     "addedAt": "2026-12-18"
+  },
+  {
+    "id": "ahtuba-ryba-141-97-tg-120277",
+    "water": "ahtuba",
+    "fish": null,
+    "coord": "141:97",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120277",
+    "postText": "#ахтуба@rr4pepper\n⭐️🐡 Буффало большеротый\n📌 Точка 141:97, клипса 8\n👤 Автор: рыболов виталик .\n💬 Посмотрел недельки увидел новую сборку,попробовал точку и нашел приятный клёв буфа,клев на обе сборки хороший,троф на собру с раком\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-18T11:00:19+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120277-1.jpg",
+      "data/photos/rr4pepper-120277-2.jpg",
+      "data/photos/rr4pepper-120277-3.jpg",
+      "data/photos/rr4pepper-120277-4.jpg",
+      "data/photos/rr4pepper-120277-5.jpg"
+    ],
+    "addedAt": "2026-12-18"
   }
 ]
