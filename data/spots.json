@@ -5499,14 +5499,13 @@
     "sources": [
       "tg-rr4fiching"
     ],
-    "post": "https://t.me/rr4fiching/4831",
-    "postText": "#лосиное@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Окунь павлиний\n🗺 Точка клева: 114:106\n\n💬 Комментарий: увидел пост, решил попробывать, вечер отстоял глухо, а с самого утра поклевачка этого красавца\n👤 Автор: CaCaHiXa\n\n✍️ Предложить пост\n⚡️ Барахолка",
-    "postDate": "2026-12-12T18:32:24+00:00",
+    "post": "https://t.me/rr4fiching/4974",
+    "postText": "#лосиное@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Окунь павлиний\n🗺 Точка клева: 114:106\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-18T04:37:57+00:00",
     "photos": [
-      "data/photos/rr4fiching-4831-1.jpg",
-      "data/photos/rr4fiching-4831-2.jpg",
-      "data/photos/rr4fiching-4831-3.jpg",
-      "data/photos/rr4fiching-4831-4.jpg"
+      "data/photos/rr4fiching-4974-1.jpg",
+      "data/photos/rr4fiching-4974-2.jpg",
+      "data/photos/rr4fiching-4974-3.jpg"
     ],
     "addedAt": "2026-12-12"
   },
@@ -6148,5 +6147,30 @@
       "data/photos/Vlad_RR_4-1317-4.jpg"
     ],
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "kuori-sig-kuorskiy-92-100-tg-4977",
+    "water": "kuori",
+    "fish": "Сиг куорский",
+    "coord": "92:100",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/4977",
+    "postText": "#куори@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Сиг куорский\n🗺 Точка клева: 92:100\n🎣 Клипса/глубина: 15/150\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-18T04:39:42+00:00",
+    "photos": [
+      "data/photos/rr4fiching-4977-1.jpg",
+      "data/photos/rr4fiching-4977-2.jpg",
+      "data/photos/rr4fiching-4977-3.jpg",
+      "data/photos/rr4fiching-4977-4.jpg"
+    ],
+    "addedAt": "2026-12-18"
   }
 ]
