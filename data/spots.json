@@ -6222,5 +6222,30 @@
       "data/photos/rr4pepper-120277-5.jpg"
     ],
     "addedAt": "2026-12-18"
+  },
+  {
+    "id": "losinoe-ryba-65-93-tg-1329",
+    "water": "losinoe",
+    "fish": null,
+    "coord": "65:93",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1329",
+    "postText": "#лосиное@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Солнечник синежаберный \nКоординаты🚩: 65:93\nСпуск📏: 95\nНаживка🪱: Червь",
+    "postDate": "2026-12-18T16:26:32+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1329-1.jpg",
+      "data/photos/Vlad_RR_4-1329-2.jpg",
+      "data/photos/Vlad_RR_4-1329-3.jpg",
+      "data/photos/Vlad_RR_4-1329-4.jpg"
+    ],
+    "addedAt": "2026-12-18"
   }
 ]
