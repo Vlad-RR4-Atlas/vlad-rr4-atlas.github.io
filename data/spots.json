@@ -3926,16 +3926,15 @@
       "tg-rr4pepper",
       "tg-vlad-rr-4"
     ],
-    "post": "https://t.me/rr4pepper/120097",
-    "postText": "#янтарное@rr4pepper\n✅⭐ Карп голый\n⭐️ Карп чешуйчатый x4\n📌 Точка 83:145, клипса 35\n💧 Температура нормальная\n👤 Автор: Асланчик Нижние Лютики\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
-    "postDate": "2026-12-17T04:13:29+00:00",
+    "post": "https://t.me/rr4pepper/120499",
+    "postText": "#янтарное@rr4pepper\n⭐️🐡 Карп чешуйчатый х2\n📌 Точка 83:145, клипса 35\n💧 Температура повышенная\n👤 Автор: карп кои кохаку.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-19T15:26:45+00:00",
     "photos": [
-      "data/photos/rr4pepper-120097-1.jpg",
-      "data/photos/rr4pepper-120097-2.jpg",
-      "data/photos/rr4pepper-120097-3.jpg",
-      "data/photos/rr4pepper-120097-4.jpg",
-      "data/photos/rr4pepper-120097-5.jpg",
-      "data/photos/rr4pepper-120097-6.jpg"
+      "data/photos/rr4pepper-120499-1.jpg",
+      "data/photos/rr4pepper-120499-2.jpg",
+      "data/photos/rr4pepper-120499-3.jpg",
+      "data/photos/rr4pepper-120499-4.jpg",
+      "data/photos/rr4pepper-120499-5.jpg"
     ],
     "addedAt": "2026-12-06"
   },
@@ -6247,5 +6246,31 @@
       "data/photos/Vlad_RR_4-1329-4.jpg"
     ],
     "addedAt": "2026-12-18"
+  },
+  {
+    "id": "yantarnoe-karp-koi-kohaku-83-145-tg-120499",
+    "water": "yantarnoe",
+    "fish": "Карп кои Кохаку",
+    "coord": "83:145",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120499",
+    "postText": "#янтарное@rr4pepper\n⭐️🐡 Карп чешуйчатый х2\n📌 Точка 83:145, клипса 35\n💧 Температура повышенная\n👤 Автор: карп кои кохаку.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-19T15:26:45+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120499-1.jpg",
+      "data/photos/rr4pepper-120499-2.jpg",
+      "data/photos/rr4pepper-120499-3.jpg",
+      "https://cdn4.telesco.pe/file/pOZrkkEh8FV6V7jtJjD8NQ_HJ-VOqD67yr0RblVHf9bXT4pPyrrSVPZmKUDY46TrwLaMy4du7KfyzxhAtE-1hmL4t0Z9d-oNFQlyGQQVOaFVX-QAREYsYGmH7cCDi1ErCp0ptMJ9-3NQ3WuLDaUm4ubWSsztzebAMRPcvkhy_GPClXOC8DoOP7SRP1J7wvNL6nYIMTQfdrOIzwjbYuJnZfe27pxVofCNp7rItQZDrBUKcg0aNlP130H86cNRnU-C4T9w1tLp134sNauCFbsRnDhBWQ6evmnVskifsnYyOUqBq_ZdJKveK_1aJRRu5I6eWEJeg49cQMhCTjq26_mNjQ.jpg",
+      "https://cdn4.telesco.pe/file/hSbrUN_7qSTZsRFI7eo3ay_jrDlTb2UEeGBJZPEC2LhxrXof-lUzre1cip0Pg9hG3_CSYPSKra5hYR9d_F1wm66KSwmUN4y32lGz4rymAe5QHezwKVJ17JkLiDuirtTyBFnAphYB1kd_rwfbPFlPXthD4FFYxqhuiFcFZ0tXMNHGY6K3DGg5mgx0PNC4AZkSMF6GKZ0Ix28VO0e_-o6PE_8G1abfiL1VV1H8MO3gSXbVQ-Qo3BZU_L5iJhpkp-Kzrq8h2lXMEO0gnhfXKGVGUupkKzOAbFMfOwHE4lZnod430QdCYqQAURwLZdC5_NcUc1LyemhhJQc4WHjQU7VseQ.jpg"
+    ],
+    "addedAt": "2026-12-19"
   }
 ]
