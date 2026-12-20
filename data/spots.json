@@ -6273,5 +6273,30 @@
       "data/photos/rr4pepper-120499-5.jpg"
     ],
     "addedAt": "2026-12-19"
+  },
+  {
+    "id": "kuori-schuka-65-50-tg-1351",
+    "water": "kuori",
+    "fish": "Щука",
+    "coord": "65:50",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1351",
+    "postText": "#Куори@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Щука\nКоординаты🚩: 65:50\nПроводка📏: рысканье \nНаживка🪱: Blast Hopper 9F-001\nАвтор: Dyrnoi",
+    "postDate": "2026-12-20T07:57:17+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1351-1.jpg",
+      "data/photos/Vlad_RR_4-1351-2.jpg",
+      "data/photos/Vlad_RR_4-1351-3.jpg",
+      "data/photos/Vlad_RR_4-1351-4.jpg"
+    ],
+    "addedAt": "2026-12-20"
   }
 ]
