@@ -6298,5 +6298,31 @@
       "data/photos/Vlad_RR_4-1351-4.jpg"
     ],
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": "losinoe-ryba-124-119-tg-120612",
+    "water": "losinoe",
+    "fish": null,
+    "coord": "124:119",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120612",
+    "postText": "#лосиное@rr4pepper\n⭐️ Солнечник красноухий\n📌 Точка 124:119, спуск 160\n👤 Автор: DeD_TuXoH24ru\n💬 Ходил по китайскому посту, там глубина 200. На этой глубине клевало лучше\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-20T08:39:50+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120612-1.jpg",
+      "data/photos/rr4pepper-120612-2.jpg",
+      "data/photos/rr4pepper-120612-3.jpg",
+      "data/photos/rr4pepper-120612-4.jpg",
+      "data/photos/rr4pepper-120612-5.jpg"
+    ],
+    "addedAt": "2026-12-20"
   }
 ]
