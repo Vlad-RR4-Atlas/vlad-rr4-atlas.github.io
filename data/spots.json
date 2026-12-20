@@ -6326,5 +6326,29 @@
       "data/photos/rr4pepper-120612-5.jpg"
     ],
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": "nizhnyaya-tunguska-ryba-111-108-tg-1364",
+    "water": "nizhnyaya-tunguska",
+    "fish": null,
+    "coord": "111:108",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1364",
+    "postText": "#нижняятунгуска@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Горбуша\nКоординаты🚩: 111:108\nСкорость📏: 50+шифт рысканье \nНаживка🪱: Ylin-Uistin Orig Popper 4-F006\nАвтор: Liron142",
+    "postDate": "2026-12-20T18:40:05+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1364-1.jpg",
+      "data/photos/Vlad_RR_4-1364-2.jpg",
+      "data/photos/Vlad_RR_4-1364-3.jpg"
+    ],
+    "addedAt": "2026-12-20"
   }
 ]
