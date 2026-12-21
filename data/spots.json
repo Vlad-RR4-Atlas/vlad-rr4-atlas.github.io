@@ -6349,5 +6349,32 @@
       "data/photos/Vlad_RR_4-1364-3.jpg"
     ],
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": "yantarnoe-karp-zerkalnyy-82-144-tg-120841",
+    "water": "yantarnoe",
+    "fish": "Карп зеркальный",
+    "coord": "82:144",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120841",
+    "postText": "#янтарное@rr4pepper\n👑🐡 Карп зеркальный\n📌 Точка 82:144, клипса 35\n💧 Температура нормальная\n👤 Автор: KanekuKen\n💬 100 часов выседа наконец-то дали плоды:) пришëл попробовать, как и вчера но не увидел что температура стала нормальной, а если бы увидел то ушëл бы, так что хорошо что не увидел сразу. Желаю всем желанных трофеев и синяков в садок:) НхНч\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-21T11:46:45+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120841-1.jpg",
+      "data/photos/rr4pepper-120841-2.jpg",
+      "data/photos/rr4pepper-120841-3.jpg",
+      "data/photos/rr4pepper-120841-4.jpg",
+      "data/photos/rr4pepper-120841-5.jpg",
+      "data/photos/rr4pepper-120841-6.jpg"
+    ],
+    "addedAt": "2026-12-21"
   }
 ]
