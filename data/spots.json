@@ -6376,5 +6376,32 @@
       "data/photos/rr4pepper-120841-6.jpg"
     ],
     "addedAt": "2026-12-21"
+  },
+  {
+    "id": "yama-ryba-264-183-tg-120871",
+    "water": "yama",
+    "fish": null,
+    "coord": "264:183",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120871",
+    "postText": "#яма@rr4pepper\n⭐️ Колюшка девятииглая х3\n📌 Точка 264:183, клипса 31\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-21T12:15:34+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120871-1.jpg",
+      "data/photos/rr4pepper-120871-2.jpg",
+      "data/photos/rr4pepper-120871-3.jpg",
+      "data/photos/rr4pepper-120871-4.jpg",
+      "data/photos/rr4pepper-120871-5.jpg",
+      "data/photos/rr4pepper-120871-6.jpg"
+    ],
+    "addedAt": "2026-12-21"
   }
 ]
