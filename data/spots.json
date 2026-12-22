@@ -6428,5 +6428,32 @@
       "data/photos/rr4pepper-120896-4.jpg"
     ],
     "addedAt": "2026-12-21"
+  },
+  {
+    "id": "yantarnoe-ryba-55-61-tg-120992",
+    "water": "yantarnoe",
+    "fish": null,
+    "coord": "55:61",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/120992",
+    "postText": "#янтарное@rr4pepper\n💰Фарм серебра 1 час\n📌 Точка 55:61, клипса 8\n💧Температура нормальная\n👤 Автор: Lunessi\n💬 Ночью клёв хуже. Фармим на ярмарку😀\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-22T00:49:19+00:00",
+    "photos": [
+      "data/photos/rr4pepper-120992-1.jpg",
+      "data/photos/rr4pepper-120992-2.jpg",
+      "data/photos/rr4pepper-120992-3.jpg",
+      "data/photos/rr4pepper-120992-4.jpg",
+      "data/photos/rr4pepper-120992-5.jpg",
+      "data/photos/rr4pepper-120992-6.jpg"
+    ],
+    "addedAt": "2026-12-22"
   }
 ]
