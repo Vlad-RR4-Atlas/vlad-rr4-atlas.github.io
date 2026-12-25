@@ -6868,5 +6868,30 @@
       "data/photos/rr4pepper-121579-6.jpg"
     ],
     "addedAt": "2026-12-25"
+  },
+  {
+    "id": "vyunok-ryba-92-113-tg-1389",
+    "water": "vyunok",
+    "fish": null,
+    "coord": "92:113",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1389",
+    "postText": "#вьюнок@vlad_rr_4 \nТрофей + задание\nРыба🐟: Карась серебрянный\nКоординаты🚩: 92:113\nСпуск📏: 140 см\nНаживка🪱: Каша манная\nАвтор: Бижанов Жан",
+    "postDate": "2026-12-25T17:59:16+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1389-1.jpg",
+      "data/photos/Vlad_RR_4-1389-2.jpg",
+      "data/photos/Vlad_RR_4-1389-3.jpg",
+      "data/photos/Vlad_RR_4-1389-4.jpg"
+    ],
+    "addedAt": "2026-12-25"
   }
 ]
