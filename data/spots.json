@@ -6956,5 +6956,29 @@
       "data/photos/rr4pepper-121900-6.jpg"
     ],
     "addedAt": "2026-12-27"
+  },
+  {
+    "id": "sura-zhereh-70-31-tg-1398",
+    "water": "sura",
+    "fish": "Жерех",
+    "coord": "70:31",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1398",
+    "postText": "#сура@vlad_rr_4\nТрофей⭐️\nРыба🐟: Жерех\nКоординаты🚩: 70:31\nСкорость📏: 50+ рысканье \nНаживка🪱: Blast Hopper 9F-005\nАвтор: 2post",
+    "postDate": "2026-12-27T17:04:49+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1398-1.jpg",
+      "data/photos/Vlad_RR_4-1398-2.jpg",
+      "data/photos/Vlad_RR_4-1398-3.jpg"
+    ],
+    "addedAt": "2026-12-27"
   }
 ]
