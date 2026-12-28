@@ -7509,5 +7509,30 @@
       "data/photos/Vlad_RR_4-1421-4.jpg"
     ],
     "addedAt": "2026-12-28"
+  },
+  {
+    "id": "severskiy-donec-ryba-100-167-tg-1425",
+    "water": "severskiy-donec",
+    "fish": null,
+    "coord": "100:167",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1425",
+    "postText": "#северскийдонец@vlad_rr_4 \nФарм\nРыба🐟: Тарань\nКоординаты🚩: 100:167\nСпуск📏: 80-90 см\nНаживка🪱: Каша перловая\nВремя ловли⏱: 1час\nСадок💵: 577 монет\nАвтор: Владислав Кузьмин",
+    "postDate": "2026-12-28T14:53:40+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1425-1.jpg",
+      "data/photos/Vlad_RR_4-1425-2.jpg",
+      "data/photos/Vlad_RR_4-1425-3.jpg",
+      "data/photos/Vlad_RR_4-1425-4.jpg"
+    ],
+    "addedAt": "2026-12-28"
   }
 ]
