@@ -5207,16 +5207,19 @@
     "verified": false,
     "sources": [
       "tg-vlad-rr-4",
-      "tg-rr4fiching"
+      "tg-rr4fiching",
+      "tg-rr4pepper"
     ],
-    "post": "https://t.me/Vlad_RR_4/1325",
-    "postText": "#медное@vlad_rr_4 \nФарм\nРыба🐟: Карасекарп, Карп чешуйчатый \nКоординаты🚩: 55:61\nКлипса📏: 5\nНаживка🪱:\nSmart Boilies Смесь специй PopUp 12\nOld Pal Пряности\nДип🍊: Mad Mayers Дьявольски Жгучий \nВремя ловли⏱: 55 минут\nСадок💵: 915 монет\nАвтор: 2post",
-    "postDate": "2026-12-17T14:11:26+00:00",
+    "post": "https://t.me/rr4pepper/122223",
+    "postText": "#медное@rr4pepper\n⭐️🐡 Карасекарп\n📌 Точка 55:61 клипса 8\n💧 Температура нормальная\n👤 Автор: milenina05\n💬 Всем НХНЧ\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-28T22:16:06+00:00",
     "photos": [
-      "data/photos/Vlad_RR_4-1325-1.jpg",
-      "data/photos/Vlad_RR_4-1325-2.jpg",
-      "data/photos/Vlad_RR_4-1325-3.jpg",
-      "data/photos/Vlad_RR_4-1325-4.jpg"
+      "data/photos/rr4pepper-122223-1.jpg",
+      "data/photos/rr4pepper-122223-2.jpg",
+      "data/photos/rr4pepper-122223-3.jpg",
+      "data/photos/rr4pepper-122223-4.jpg",
+      "data/photos/rr4pepper-122223-5.jpg",
+      "data/photos/rr4pepper-122223-6.jpg"
     ],
     "addedAt": "2026-12-12"
   },
@@ -7555,6 +7558,32 @@
       "data/photos/Vlad_RR_4-1429-1.jpg",
       "data/photos/Vlad_RR_4-1429-2.jpg",
       "data/photos/Vlad_RR_4-1429-3.jpg"
+    ],
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "vyunok-elec-72-85-tg-122229",
+    "water": "vyunok",
+    "fish": "Елец",
+    "coord": "72:85",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122229",
+    "postText": "#вьюнок@rr4pepper\n#задания@rr4pepper\n⭐️ Елец\n🎄 Задание 15 MMXXVII Экстра\n📌 Точка 72:85, спуск 18\n👤 Автор: пивкот\n💬 заброс с руки на 50-60\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-28T22:16:49+00:00",
+    "photos": [
+      "data/photos/rr4pepper-122229-1.jpg",
+      "data/photos/rr4pepper-122229-2.jpg",
+      "https://cdn4.telesco.pe/file/PVFWTZfEpfp13tviCn9riIzUE_oIKDelxEOW2MRVuwOZ7ePi_YBHVNLsERS9YX-OK-jn6cFtEsHiOCyu1m-0TJYIpgjHJahU__Ue6ASyzdqHcqKyV4Zw7_VMr0b8wzRZP0NU4zmGikeXJjDBdBmNVA4hLaPllhcrSzuZ42JvZoUWHzqG-HdQYdZs7tSXIn-FhKQeBIX9i4f8XFx0GqCSY6FJMmii8v4RWxLQRZeFLTnrTRASBj4PyHUBkaUiR2mIlpVVpGq1-ytfUwDFro_Ga1hiSHSuQ-e1-wqK9eSvgfqekGLdXnBHOsdRckqjI4FyJ4p29tZj-YBbzP5oeJD-cw.jpg",
+      "https://cdn4.telesco.pe/file/Ztv9cJu1OZwuCHdabGHQqU-t9XqkMLNSS9K9f8I4zw66Wa6TpgTJU1MAQ8GgmwbURYog4wa2J7FXBqWgT2xIhvD76dZYQv6NGBoMGUsqX8ZG0749_PhRPOXbxjPHBCW2mYgphZrnUURBP8DQIsoqOjsqabtmb0vj647hJZOgyLwOrA1gCtJQyUteZkuFBAFsqHGt2vGYrKCKPb7hkpqYp83UtCp9FRgJssuE-UCa3yWvGDNCQ2H7dCjtwxBzPRsrUbzXpFq0o896h5SvR8eoDIpQwa1-Z-pH-B9hsIRRT_ksfO2uxBvAW6tnjltlvUEOuNYjrKwfL22hEGorZUEmZw.jpg",
+      "https://cdn4.telesco.pe/file/hJFCkM-nm2TH67mQrLxoL2X5iAxnSCHnalXlVvLpCAxexzDc6AdpOy24q_bZq8JOthnp21vwSai1WjpIGGfBXQXzIz8HXqIVTxdHzQtlzIx8Snbtvh70fCHnBt4TRuwfi7mlhYqQTKmuIsjOAbjHa_XQ5mVn9HFpVdIsoHdbVof8qAU-HSc7WQnuHOyLcl8oVZ97jIkDH4xoSK19fvCqXOAPM-6Ev0ZMQWDT7f66MsYeqVXfEIqJnBj7v8RbmAN0gNETMYfwGqrOoeq7yt7N0ClLmUyxGFuSp2VnFYe1GC92C2xGT1t3o4H-qRW6hrFJ0JCk5GgOgTWcS1U0waZ8Hw.jpg"
     ],
     "addedAt": "2026-12-28"
   }
