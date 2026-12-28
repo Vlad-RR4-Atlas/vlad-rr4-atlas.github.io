@@ -1873,18 +1873,17 @@
     "note": null,
     "verified": false,
     "sources": [
-      "tg-rr4pepper"
+      "tg-rr4pepper",
+      "tg-rr4fiching"
     ],
-    "post": "https://t.me/rr4pepper/121545",
+    "post": "https://t.me/rr4fiching/5038",
     "photos": [
-      "data/photos/rr4pepper-121545-1.jpg",
-      "data/photos/rr4pepper-121545-2.jpg",
-      "data/photos/rr4pepper-121545-3.jpg",
-      "data/photos/rr4pepper-121545-4.jpg",
-      "data/photos/rr4pepper-121545-5.jpg"
+      "data/photos/rr4fiching-5038-1.jpg",
+      "data/photos/rr4fiching-5038-2.jpg",
+      "data/photos/rr4fiching-5038-3.jpg"
     ],
-    "postText": "#медвежье@rr4pepper\n✅⭐ Усач альбинос\n📌 Точка 55:31, клипса 21\n💧Температура нормальная\n💬 Личинка майского жука. Прикорм - семена рапса, рубленый червь, глина, сушеные рачки, дрейссена, краб и мидии.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
-    "postDate": "2026-12-25T10:40:06+00:00"
+    "postText": "#медвежье@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Усач альбинос\n🗺 Точка клева: 55:31\n🎣 Клипса: 20\n🌡 Температура воды: Нормальная\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-28T09:23:55+00:00"
   },
   {
     "id": "mednoe-karp-super-friks-57-50-tg-4401",
@@ -7108,6 +7107,79 @@
       "data/photos/rr4pepper-122095-3.jpg",
       "data/photos/rr4pepper-122095-4.jpg",
       "data/photos/rr4pepper-122095-5.jpg"
+    ],
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "belaya-ryba-73-52-tg-5035",
+    "water": "belaya",
+    "fish": null,
+    "coord": "73:52",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5035",
+    "postText": "#белая@rr4fiching\n#задания@rr4fiching №22 Экстра\n\n🐟 Рыба: Таймень\n🗺 Точка клева: 73:52\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-28T09:23:00+00:00",
+    "photos": [
+      "data/photos/rr4fiching-5035-1.jpg",
+      "data/photos/rr4fiching-5035-2.jpg",
+      "data/photos/rr4fiching-5035-3.jpg"
+    ],
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "yama-sima-zhilaya-188-200-tg-5048",
+    "water": "yama",
+    "fish": "Сима жилая",
+    "coord": "188:200",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5048",
+    "postText": "#яма@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Сима жилая\n🗺 Точка клева: 188:200 / Клипса: 35\n🎣 Глубина: 150\n\n💬 Комментарий: Глубина 150 см\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-28T09:27:52+00:00",
+    "photos": [
+      "data/photos/rr4fiching-5048-1.jpg",
+      "data/photos/rr4fiching-5048-2.jpg",
+      "https://cdn4.telesco.pe/file/HQ95krFwWGrtdJEqK38yWnXjw-ipWp4VmNO_pGvNJTAULCKcw37XSFDwV3sebwE-8k2v_r1DHr0jJGjggU1dZ_YA7b-nmymnjmxtdJa6ng_cUECJ0NafQ8a4l7b4ie9sakch95gVUnSYNbN9SaNbjjCCBHj1yXosp8e_oWLxcfPzaNlpXpPEW6oLmsy_j20qDcGcO7uNyZKF0PDPI4kcq4bzD1UUCNDKlfNWiwgX5zM6P08MnxFGN3EWNhyTwXr3A0h9leHNsQjlkCrrMLd-RvrKFvXJAWrgWWsRXbPEmHIWQkCS6JAxrJ7ZW6kKRbY-8OuHDj1I9O4A6rEpkT2tOA.jpg"
+    ],
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "yama-ryba-139-136-tg-5051",
+    "water": "yama",
+    "fish": null,
+    "coord": "139:136",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5051",
+    "postText": "#яма@rr4fiching\n#задания@rr4fiching №34 Экстра\n\n🐟 Рыба: Ленок острорылый\n🗺 Точка клева: 139:136\n🎣 Скорость: 14\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-28T09:28:41+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/lrLKWLpbM9nTAae9T9ORQkLgAvKi0tpuEwgKEqee-tCrEcWfdhHZDYbm-4GYuUnC4tQg6pRM_bl_3sZfa59CzEieQO-azTtqhQlYimIyjEhlf_seoBnz5ArCv3PRs7cGrLUXYf-08sYjlvCX7GIMMj1tGULWEeyW3H5DE-9pRSLfRV_Y4UjqfsSwqbfgO4qSY1J36p0RTQpfiaUntG1wVcZCkqOo-rGrupQZ8VAUocC-2O6_lvOxwHKR4Imr-KNxhVCujtPcLRMsCaJ7pnwcGunVkFd_1hCq3Vtyxs5w5_WU1bJusjcvILx6oB4q6LTGTS9gbRs1VMNBeRbisoJYEA.jpg",
+      "https://cdn4.telesco.pe/file/Qt4p4jZ59nSz41Td_YPmsohflAUtkM1N38Rv0-qI_pFvVW8WnwuQy2eQ39vcR23v4FBbwJHf0DxwV1rj9AbS_W6PwpCrAdOEt0Du8lz7nQdgpySaE2fYcMhWbf3wmIXVo5jMKyg-V5LMCMyzWUAHEIOp5OwRAoD0m1NJzUm-ie9rdfBhePE719h9j24SV4CNC1KtbqwNVC5nuhQ00ZPnOqp-eRwGQD6m3qbzHUTHyhzFF9IN2d-oDHAywNdeoZgwSKY2XKzhNcclgPIQijnHivcAwZOo9nRSZoYut-r8jBNJkPF8Wq93Ia6TsXz7EgJQcPniBzw7rADoNxaE0L0xhA.jpg",
+      "https://cdn4.telesco.pe/file/KkldKMXm7MD9MYrwZDcUvr_cE_h7iquKZmqLraEkqy_cagQIN6q7wqr4osCX212X8r8NAjl4J8GFCzDMWxhuf1c9ur4V8bGBG1rvoArzKtJR9OSas2ndDBA_znvZA31FX492KTSrTh9BG1pqAtJ-S4QjTvWgUi1E_ksZ176zUmkavQuT7IfSnvs9E3VpTz8b8RdijKQuu4sV9aEEgdgynWP505iFUmSShsBpUbNs0O3Jew4FGyHkK72LKlDwb0_JVpop6Gu330qTjUNwN-kxfhEiuIz06SmjbLRHlI5r92liRltvGfnn7RvlJ5JCowEYo_tSuv3XH4uISZLt8F-Avg.jpg",
+      "https://cdn4.telesco.pe/file/OMWW62IT8rPzyZv4HrKaQQprlX7mtmHyTXbWlfuhdrztjE6FXa3Ikip6snCbcqWBm2jQc3Y9hW2mtCYyElzlX9crikuTPiJIP3s4CmVgcHHeQDW12tAe_2HM3bQNx3-skz-WP_BTxEiBBNlAuZkxPo4nfAU3MZuBLuEiVwAsQ0ENgwCRZndAn8_-yKXPiivhIeHeBdqXnE--c5E57no7ppeQRv0CfRUOlkXM7EVUDXtJpH5MHhc_nlSJjvTSbvS7wzWP6UVm1Y8wRyAN12wS3MQuN9DWInAoH-Ufs4P6DFiPo_4uyHf1ou7sWzwWXjb4KwowJL46HQ17eJNoAgDx9Q.jpg"
     ],
     "addedAt": "2026-12-28"
   }
