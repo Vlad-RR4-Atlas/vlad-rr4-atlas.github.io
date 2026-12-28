@@ -7534,5 +7534,29 @@
       "data/photos/Vlad_RR_4-1425-4.jpg"
     ],
     "addedAt": "2026-12-28"
+  },
+  {
+    "id": "vyunok-elec-87-103-tg-1429",
+    "water": "vyunok",
+    "fish": "Елец",
+    "coord": "87:103",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1429",
+    "postText": "#вьюнок@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Елец\nКоординаты🚩: 87:103\nСпуск📏: 30-40\nНаживка🪱: Кастер\nАвтор: Владислав Кузьмин",
+    "postDate": "2026-12-28T16:24:37+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1429-1.jpg",
+      "data/photos/Vlad_RR_4-1429-2.jpg",
+      "data/photos/Vlad_RR_4-1429-3.jpg"
+    ],
+    "addedAt": "2026-12-28"
   }
 ]
