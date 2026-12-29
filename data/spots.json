@@ -7697,5 +7697,30 @@
       "data/photos/rr4pepper-118403-5.jpg"
     ],
     "addedAt": "2026-12-08"
+  },
+  {
+    "id": "yantarnoe-karp-krasnyy-starvars-cheshuychatyy-83-145-tg-1435",
+    "water": "yantarnoe",
+    "fish": "Карп красный Старварс чешуйчатый",
+    "coord": "83:145",
+    "place": null,
+    "bait": "Helen Van Zandt Амино 24 + Craft Baits Базовый белый 22",
+    "groundbait": null,
+    "clip": "35",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1435",
+    "postText": "#Янтарное@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Карп красный Старварс - чешуйчатый \nКоординаты🚩: 83:145\nКлипса📏:35\nНаживка🪱:\nHelen Van Zandt Амино 24\nCraft Baits Базовый белый 22\nДип🍊: Helen Van Zandt Амино икс\nАвтор: Лео_Бро",
+    "postDate": "2026-12-29T08:41:37+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1435-1.jpg",
+      "data/photos/Vlad_RR_4-1435-2.jpg",
+      "data/photos/Vlad_RR_4-1435-3.jpg",
+      "data/photos/Vlad_RR_4-1435-4.jpg"
+    ],
+    "addedAt": "2026-12-29"
   }
 ]
