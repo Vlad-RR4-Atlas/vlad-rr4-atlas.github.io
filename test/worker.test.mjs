@@ -11,7 +11,7 @@ async function load() {
   d.spots = d.spots.map((s) => ({ ...s, photos: (s.photos ?? []).filter((u) => u.startsWith('data/')) }));
   return d;
 }
-const html = (id, text, photo) => `<div class="tgme_widget_message_wrap" data-post="rr4pepper/${id}"><div class="tgme_widget_message_photo_wrap" style="background-image:url('${photo}')"></div><div class="tgme_widget_message_text">${text}</div><time datetime="2026-11-28T10:00:00+00:00"></time></div>`;
+const html = (id, text, photo, date = '2026-11-28T10:00:00+00:00') => `<div class="tgme_widget_message_wrap" data-post="rr4pepper/${id}"><div class="tgme_widget_message_photo_wrap" style="background-image:url('${photo}')"></div><div class="tgme_widget_message_text">${text}</div><time datetime="${date}"></time></div>`;
 
 function makeIo(d, pages) {
   const calls = { commits: [], images: [] };
@@ -47,9 +47,9 @@ test('без новых постов коммита нет', async () => {
 
 test('новый пост про существующую точку обновляет её', async () => {
   const d = await load();
-  const old = d.spots.find((s) => s.post && s.coord && s.fish && s.water);
+  const old = d.spots.find((s) => s.post && s.coord && s.fish === 'Елец' && s.water);
   const water = d.waters.find((w) => w.id === old.water);
-  const io = makeIo(d, { rr4pepper: html(999998, `${water.name} Коорд: ${old.coord} ${old.fish}. Наживка: тесто`, 'https://cdn4.telesco.pe/file/y.jpg') });
+  const io = makeIo(d, { rr4pepper: html(999998, `${water.name} Коорд: ${old.coord} ${old.fish}. Наживка: тесто`, 'https://cdn4.telesco.pe/file/y.jpg', '2099-01-01T10:00:00+00:00') });
   const { changed } = await runPipeline(io);
   assert.ok(changed);
   const spots = JSON.parse(io.calls.commits[0].files.find((f) => f.path === 'data/spots.json').text);

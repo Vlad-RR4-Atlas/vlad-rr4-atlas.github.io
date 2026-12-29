@@ -1,5 +1,6 @@
 // Разбор публичной веб-версии канала (https://t.me/s/<канал>) и поиск в постах точек клёва.
 // Сохраняем только факты (водоём, рыба, координата, наживка) и ссылку на пост, а не текст целиком.
+import { postFish } from './fish.mjs';
 import { dedupeKey, slug } from './merge.mjs';
 
 const ENTITIES = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&nbsp;': ' ' };
@@ -54,24 +55,35 @@ export function findWater(text, waters) {
 // Координата принимается, только если рядом есть слово «коорд» или «точка»: иначе «в 21:30» было бы временем.
 const COORD_NEAR = /(?:коорд\p{L}*\.?|точк\p{L}*)\W{0,12}(\d{1,3})\s*[:;хx]\s*(\d{1,3})/giu;
 
+const LABEL_LINE = /^[^\p{L}\n]*\p{L}[\p{L}\s/]{1,24}[^\p{L}\d\n:]{0,8}:/u;
+
 /**
- * Рыбы, названные в тексте. Это разные рыбы: «Усач» и «Усач короткоголовый». Сначала ищем длинные названия
- * и вычёркиваем их из текста, чтобы короткое не нашлось внутри длинного.
+ * Значение после «Название: …». Между названием и двоеточием может стоять значок («Наживка🪱:»).
+ * Если наживка записана в несколько строк, берём их все до следующей подписанной строки.
  */
-export function matchFish(normText, fishNames) {
-  let rest = normText;
-  const found = [];
-  for (const name of [...fishNames].sort((a, b) => b.length - a.length)) {
-    const n = norm(name);
-    if (rest.includes(n)) { found.push(name); rest = rest.split(n).join(' '); }
+export function field(text, label) {
+  const lines = text.split('\n');
+  const re = new RegExp(`(?:${label.source})[^\\p{L}\\d\\n:]{0,8}?\\s*[:\\-–—]\\s*(.*)$`, 'iu');
+  for (let i = 0; i < lines.length; i++) {
+    const m = re.exec(lines[i]);
+    if (!m) continue;
+    const parts = [m[1].trim()];
+    const more = [];
+    let j = i + 1;
+    while (j < lines.length && more.length < 4 && lines[j].trim() && !LABEL_LINE.test(lines[j]) && !lines[j].startsWith('#')) more.push(lines[j++].trim());
+    // Продолжение берём, только если дальше идёт подписанная строка: иначе это уже обычный текст поста.
+    if (more.length && j < lines.length && LABEL_LINE.test(lines[j])) parts.push(...more);
+    else if (!parts[0] && more.length) parts.push(more[0]);
+    const value = parts.filter(Boolean).join(' + ').slice(0, 200).trim();
+    if (value.length >= 2) return value;
   }
-  return found;
+  return null;
 }
 
-/** Значение после «Название: …» до конца строки. */
-function field(text, label) {
-  const re = new RegExp(`(?:${label.source})\\s*[:\\-–—]\\s*([^\\n]{2,160})`, 'iu');
-  return re.exec(text)?.[1]?.trim() || null;
+/** Клипса: «Клипса📏: 8-9», «клипса 25», «Клипса: 5 м». */
+export function clipOf(text) {
+  const m = /клипс\p{L}*[^\p{L}\d\n]{0,8}(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?/iu.exec(text);
+  return m ? (m[2] ? `${m[1]}-${m[2]}` : m[1]) : null;
 }
 
 /**
@@ -84,14 +96,15 @@ export function extractSpots(post, { waters, fishNames, sourceId }) {
   if (!water) return [];
   const coords = [...post.text.matchAll(COORD_NEAR)].map((m) => `${m[1]}:${m[2]}`);
   if (!coords.length) return [];
-  const fish = matchFish(text, fishNames);
+  const fish = postFish(post.text, fishNames);
   const bait = field(post.text, /наживк\p{L}*|насадк\p{L}*/iu);
   const groundbait = field(post.text, /прикорм\p{L}*/iu);
+  const clip = clipOf(post.text);
   const out = [];
   const unique = [...new Set(coords)];
   for (const coord of unique) {
-    for (const f of fish.length ? fish.slice(0, 3) : [null]) {
-      const spot = { id: '', water: water.id, fish: f, coord, place: null, bait, groundbait, clip: null, note: null, verified: false, sources: [sourceId], post: post.url, postText: post.text, postDate: post.date ?? null, photos: post.photos ?? [] };
+    for (const f of fish.length ? fish.slice(0, 5) : [null]) {
+      const spot = { id: '', water: water.id, fish: f, coord, place: null, bait, groundbait, clip, note: null, verified: false, sources: [sourceId], post: post.url, postText: post.text, postDate: post.date ?? null, photos: post.photos ?? [] };
       spot.id = slug([water.id, f ?? 'ryba', coord, 'tg', post.id].join(' '));
       out.push(spot);
     }
@@ -133,6 +146,7 @@ export function splitUpdates(candidates, spots) {
       ...old,
       bait: c.bait ?? old.bait,
       groundbait: c.groundbait ?? old.groundbait,
+      clip: c.clip ?? old.clip,
       post: c.post, postText: c.postText, postDate: c.postDate,
       photos: c.photos?.length ? c.photos : old.photos ?? [],
       sources: [...new Set([...old.sources, ...c.sources])],

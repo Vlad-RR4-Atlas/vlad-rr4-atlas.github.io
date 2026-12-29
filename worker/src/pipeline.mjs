@@ -2,6 +2,7 @@
 // через GitHub API одним коммитом. Логика разбора постов общая с scripts/ (scripts/lib/tg.mjs).
 // Все внешние вызовы идут через переданные функции, поэтому конвейер проверяется тестом без сети.
 import { extractSpots, filterNew, parseChannelHtml, splitUpdates } from '../../scripts/lib/tg.mjs';
+import { FISH } from '../../scripts/lib/fish.mjs';
 import { validate } from '../../scripts/lib/validate.mjs';
 
 // У бесплатного Cloudflare Worker лимит 50 внешних запросов на запуск, держим запас.
@@ -17,7 +18,7 @@ const json = (v) => JSON.stringify(v, null, 2) + '\n';
  * @returns {Promise<{report:string[], changed:boolean}>}
  */
 export async function runPipeline(io, limits = LIMITS) {
-  const report = [];
+  const report = [`Словарь рыб: ${FISH.length}`];
   const channels = await io.readJson('channels', []);
   const state = await io.readJson('inbox-state', {});
   let inbox = await io.readJson('inbox', []);
