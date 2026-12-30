@@ -4981,13 +4981,15 @@
       "tg-rr4pepper",
       "tg-rr4fiching"
     ],
-    "post": "https://t.me/rr4fiching/4957",
-    "postText": "#ахтуба@rr4fiching \n#трофей@rr4fiching\n\n🐟 Рыба: Шемая каспийская \n🗺 Точка клева: 63:133\n🎣 Глубина: 150\n\n✍️ Предложить пост\n⚡️ Барахолка",
-    "postDate": "2026-12-14T20:16:28+00:00",
+    "post": "https://t.me/rr4pepper/122585",
+    "postText": "#ахтуба@rr4pepper\n⭐️ Шемая каспийская\n📌 Точка 63:133, глубина 150\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-30T14:38:05+00:00",
     "photos": [
-      "data/photos/rr4fiching-4957-1.jpg",
-      "data/photos/rr4fiching-4957-2.jpg",
-      "data/photos/rr4fiching-4957-3.jpg"
+      "data/photos/rr4pepper-122585-1.jpg",
+      "data/photos/rr4pepper-122585-2.jpg",
+      "data/photos/rr4pepper-122585-3.jpg",
+      "data/photos/rr4pepper-122585-4.jpg",
+      "data/photos/rr4pepper-122585-5.jpg"
     ],
     "addedAt": "2026-12-11"
   },
@@ -7821,6 +7823,57 @@
       "data/photos/rr4pepper-122571-3.jpg",
       "data/photos/rr4pepper-122571-4.jpg",
       "data/photos/rr4pepper-122571-5.jpg"
+    ],
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "yama-krasnoper-mongolskiy-141-136-tg-122576",
+    "water": "yama",
+    "fish": "Краснопёр монгольский",
+    "coord": "141:136",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "35",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122576",
+    "postText": "#яма@rr4pepper\n✅ Краснопёр монгольский\n📌 Точка 141:136, клипса 35, спуск 150\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-30T14:34:17+00:00",
+    "photos": [
+      "data/photos/rr4pepper-122576-1.jpg",
+      "data/photos/rr4pepper-122576-2.jpg",
+      "data/photos/rr4pepper-122576-3.jpg",
+      "https://cdn4.telesco.pe/file/JNCjkk3vTi9DSASgYorQ3EQpstLvoiTFViR5Ck07_fFKoMTqGTG4qE5dRmuAIUYjR6KnZOrztodrj5JDXA9hP3n_9zGb06T2eoMn6oovd5K9j1snWJCxH8EHk30cndaTXPWovcBBeoqZsi2LduUjFQFhTXA1Mf986lUAlMwBJ9_vRXx56DUUK60NrBxn9ClGRtlG-N3ERTRl_701iOXK8cIoW0PUancYNVI19_29juidMCCDMOka3m3KIPHjHNMDhaCEekfpb8q1iyV7I9iy5PhXAU6vDQZr2D6sABtSZKFqblMr2FAtgyY5I4XsAgAI5zc5JVMaTtwAqRlTWINkKQ.jpg"
+    ],
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "ahtuba-losos-kaspiyskiy-147-23-tg-122580",
+    "water": "ahtuba",
+    "fish": "Лосось каспийский",
+    "coord": "147:23",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "27",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122580",
+    "postText": "#ахтуба@rr4pepper\n✅⭐ Лосось каспийский\n📌 Точка 147:23, клипса 27\n💬 На плотву\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-30T14:36:17+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/nsQzKBLd7oQyFcuyejbxEYMSJAGynxPQ75blW4xrfNXjulP6-O_Cqvq1pHGQeBdSRIQ8xvbNPp0FwS3x9fovbhxgI0Cuhnw6Pvk1UTZRTO2u3kGMzf_Rd4PLBafggyoC6p-X_gw-Qmzky1_-Q3u1w6BhHqGx5FdGlW_LT9ylklGiODDNdYFUBozJaqW3RxMmGR1Zr2w7E0ZEbuFd_6AWy9UxWTtZH1H6ekKJ075NTR51UojtuToIIjB4XPt_42Lvdx7vicY-9dq_geNmFpww3gaSG8cRC-Sb7hsl2GNaKnXEt972KfGq4eN99qOwUbU3CYQf8FT2IVlP9SX1H2D9FQ.jpg",
+      "https://cdn4.telesco.pe/file/LHG5c2LIiGFsDDb-UOAWIEjh4heUP80C-hTIeyZjJiljihPmrf3ilUORFa39Oy2vt8xIDor8w1PvDHIYmD15qjjfAi-_a6CyNHbazlIro8jVZF4cfdciIgkSRWCHIYDoTW8ao6Hc3noO0qKWiwo-LFpccBJSMw8kA_IYAlSk6G189MXfdhfQEG701Vr1t60_qrjWGUnKsYIYjccu5AMDU711tv4_7rTJRtZ0BohINLaLHeXCDBOISy7nEZ2XJtZIFFm6dk-rR82ywPx7g1_rm_3BntTd3eUeLUMznMNPnTFiaV28Wj21w9Hx6hHO6YBJ2RlXzT5c8alR-icFXaa3Xw.jpg",
+      "https://cdn4.telesco.pe/file/keFoiLsy_HH-4Iea8_FH9jRq1uLzmA2FdQBMJWnwSyPtwdL2aVYCJYRXuZl3MBf5TovJ9hm0XrjjbqbV1md5P62XnI6VWtyvi5VSzNGtMFMN7RcKxP7NKQzEOY49M6JspD5FjzfdUoHBkcIn-VOd-pyTPq336E3uicLVOSFoHtdGHjte7DuK9MSvQq_fvhYcsseVHHubwkdDLEwidXxe98CsEDIOTCuExhywN8REV2vphAs6jfQV3dmeP7EEgBcY1Cp5SaWpqw89jl2Nk4lJBK-QJs9Ptn0dTmVqwY60HaLfPVeMX_L5whIca2WN4oOmb-GvndEbVDmAYUNd4_HSiA.jpg",
+      "https://cdn4.telesco.pe/file/vBDb53RhvB2TmTBu6A8HxXg5OjXR717H1XlsbMRd5sKmnV6tZwwK1MfrYvlBlVSyEDF-d_nY20k_rajOPWNwFeD8dz_aazToTifGMJtnuPvrvVwHGBtBgV9LWGrKIN-YKV9BvG8WFvREasy0bjk5JxJ1kjNI-X2BXTLGYUA8N2xm99-EW8LXJonWt5nKT4LIHKOSdrrbTN8SzXo2oHNBdxS2UAQLVpL2FIw0O4Xj7AEvN7TCpWexmCNHKxras8fwOD7E576dIjEJxV-J4iU0xttA0ftDUOV4eVj1lK8OW1gr_Ld_0gDypI2QSjkLdO7RoEpzomYU8aug7GE-VALqEQ.jpg",
+      "https://cdn4.telesco.pe/file/HH-brlCbQjloyDZLOcslTA2YRT044HO8EyRfc75I-iflfeRoGxpz8Cp2FL5RFG03GPZ0EuTbTJwvxJEt7TyBwY0oeTQPQnaez8HHkkDr5lztuUV_qBag0UUnr2gSwAqgTXtZx-80U_CsQSNJyf29y54tMbkutHTQPl-2pgM5DrDY93b9liy60fcLqwESgvBof6g_SV21_gPXqQI3jvd9D0KHMDtMKSos8V05stMdLNPJv6hQVPWx80gxrdL-1i-myu9OpiA7VD3IJNcqWH4f__ICwQe9q6_Pu5SN8uZvnQVRdl8dg7BXc0xN5_ix-58auj-TDVfVxIXGZlZB5o8TwQ.jpg"
     ],
     "addedAt": "2026-12-30"
   }
