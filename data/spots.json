@@ -5541,21 +5541,21 @@
     "place": null,
     "bait": null,
     "groundbait": "ржаные отруби, черная смородина 10 (дробл), черная смородина popup 10 (дробл), черная смородина 5/8, черная смородина.",
-    "clip": "6",
+    "clip": "9",
     "note": null,
     "verified": false,
     "sources": [
       "tg-rr4pepper"
     ],
-    "post": "https://t.me/rr4pepper/119557",
-    "postText": "#медное@rr4pepper\n⭐️ Линь Квольсдорфский\n📌 Точка 67:59, клипса 6\n💧 Температура нормальная\n💬 Черная смородина PopUp 15 + Черная смородина Желтый + Черная смородина. Прикорм - ржаные отруби, черная смородина 10 (дробл), черная смородина popup 10 (дробл), черная смородина 5/8, черная смородина.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
-    "postDate": "2026-12-13T16:24:52+00:00",
+    "post": "https://t.me/rr4pepper/122704",
+    "postText": "#медное@rr4pepper\n⭐️ Линь Квольсдорфский \n📌 Точка 67:59, клипса 9\n💧 Температура нормальная\n👤 Автор: M.a.t.r.i.x\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-31T11:16:04+00:00",
     "photos": [
-      "data/photos/rr4pepper-119557-1.jpg",
-      "data/photos/rr4pepper-119557-2.jpg",
-      "data/photos/rr4pepper-119557-3.jpg",
-      "data/photos/rr4pepper-119557-4.jpg",
-      "data/photos/rr4pepper-119557-5.jpg"
+      "data/photos/rr4pepper-122704-1.jpg",
+      "data/photos/rr4pepper-122704-2.jpg",
+      "data/photos/rr4pepper-122704-3.jpg",
+      "data/photos/rr4pepper-122704-4.jpg",
+      "data/photos/rr4pepper-122704-5.jpg"
     ],
     "addedAt": "2026-12-13"
   },
@@ -7955,6 +7955,137 @@
       "data/photos/rr4fiching-5156-3.jpg",
       "data/photos/rr4fiching-5156-4.jpg",
       "data/photos/rr4fiching-5156-5.jpg"
+    ],
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "komarinoe-lesch-70-80-tg-122688",
+    "water": "komarinoe",
+    "fish": "Лещ",
+    "coord": "70:80",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "10",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122688",
+    "postText": "#комариное@rr4pepper\n⭐️🐡 Лещ\n📌 Точка 70:80, клипса 10\n👤 Автор: AnosVoldigoad\n💬 Лещ трофейный и плотва после 3 мин. Кому нужно выполнить НГ квест присоединяйтесь\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2026-12-31T11:11:23+00:00",
+    "photos": [
+      "data/photos/rr4pepper-122688-1.jpg",
+      "data/photos/rr4pepper-122688-2.jpg",
+      "data/photos/rr4pepper-122688-3.jpg",
+      "https://cdn4.telesco.pe/file/ujCMhmoLS56ZVZGyV-IlLiNieD43qNNskOLl5hCh2Pr-M8XjU9oTvzqIZdJqgjQ8C0qaM-VSIIEsX_sQOmlfkG-hZQ8DYMXtYY4tb9UG4bB3JLFW_4H9UN0_WCF7XOjrj8oLDlg_1cxLIWiKOr2oC2QvTBLQDag2iqhP2UKWNACWAVnjaSwSLlVOnUrneSSjv7KH3YeHqGDZpqzRYnRXaypgHaWnhvuMI456ymdj0zG9hlWhMrKORo9Mec-9ptTS4YWynfEJz5741xybFQnn5IyNGcbJVCGHDeSRsgO1bo2dWWupGUglPV11hEQyUNcFlobFwEQ5bnLgpVP1aHJL1g.jpg",
+      "https://cdn4.telesco.pe/file/N_UXEOXsjLGcoDFBdzeXRzbFwJ46js9sG94sVMuSbOncpRtSy7SPbVXzQm-4jsBVY0E-KpttXgQx9zGE0VZOx0nrA4JOT_RoKFKLlYsM3O8xgJkwox0UWk7JAE-wKXbJ9cg_ZUI37xY4y7a6G728sSlMi7e9_Y7Igfj1LAIOFgTEIbDyg6CxrrAoYHxrCosRRJavE425XDWV075jSyXZHdR05pPlI38nlx87STZZxJxhz33FjLS2yh19YkWPZfCTDGwP0QkvBHJ1LR4nEpqxSbIx_IDoxswGSONXZWEIEPVCZBsxeObO___ta16STWu1pVnvorzxaUS2eMqbHeo3pg.jpg"
+    ],
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "belaya-gustera-66-30-tg-5166",
+    "water": "belaya",
+    "fish": "Густера",
+    "coord": "66:30",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "18",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5166",
+    "postText": "#белая@rr4fiching\n#задания@rr4fiching №9 Обычные\n\n🐟 Рыба: Густера\n🗺 Точка клева: 66:30\n🎣 Клипса: 18\n\n👤 Автор: Фантом-\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T11:11:32+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/NjOAuEAzNsNUEpeg9cP3B4-TcyN0Jzrg6CkYyFhzaBlSF7RDB0RjfUCVDoco7TZKFnPcz3Szml1GDrCI3chsmCTJTU_oOzxoHdoWE4KsS81h2LyosoSC31f6ztEvshg_LtShH4JJTukXkKYNF1_YcWYBZHB_2PToRlKMIf4OvSnFj2n4bRJy7YLZT63d6w2It3x_KUh3Id0h_N_Uhk6KZzFj70oDOOkkk2399pWopcXyIL9JEvcPLN7aIEbhi2GVQOH63DqCj5xga3muHogHu5QqBtAok9EDw-e3KY3knbTkFifuy2q89nHgsTNOWxjN7Pk3AV5JdC6XdSjZ6lQi0Q.jpg",
+      "https://cdn4.telesco.pe/file/jgO68D6Ib1F2zjE1h_AhGcJbev3btg4FeGkibtty6iBWb8OCmfA1eXesDA7oeURqtKvH0WamuO_W99I7ILU66S8Fb6Iv1MO3EsSlhiJOu_1Yb8kWH-7p8ZaTu464WGIuMn96_B39dXIMM753qpa7AsR8mjhqVhmTeiv_J3duy7jKcGnY2Y7C1rEH0_E1QMe30Pk0IVbSTa5Lp4TyEY7WoZS7oexQksyhuCSzRd1KJBKH4J4JaAkB-Vx8kUyhkLFndmDhIvEcWUJl_ml4kr_JhQwecRzt-K58izbg_Yp7PZSd8KTUsnIhfXx1_yuB52v0i8rtn656IpORQ71YuqHfbw.jpg",
+      "https://cdn4.telesco.pe/file/L7p4oymd2QDSrKBCByBvJQYnueD1jjWSpMlE8f3ApbzcIYe2w7cGR4_EqIwenESIN7SfwBhEbcQX8aDw_LJ4DdzEI4RD_lPxnxbuXxjmiY3dSk2cyj30lLvXdrn7vmXdbFEigu9LLYx6MRr0WRmVeh4KANXH0PRMXM-oPcs9-2Q5HKwIwwicRkPa2FUR_E4IUcT5VlGAcFyBfDe5Ws_0NVlRFHkiyFmriJs6nQ8xBKItHeiY6SYmxovH3TWAIshH89iNQKKk-sbCCPvITY8nr93RYG0noWDq9xwyfOAcKrbqJWQb7UZsPuSMPhahLuNPRLcTsqfjn7K05QgMt_nr8w.jpg",
+      "https://cdn4.telesco.pe/file/Q2b03w3uLzgQDVQrLV5XVcsbwnOw4NQcXiV3qdeM3tXtm_HkSYLW1F9kobOsDLPj9W2Qp097H1exMt40NgqoJxljLdqhvbrVrHypI8tBheMourIetnzR_3WkOElyOV810MKIAPF-s_dkmUrpTqyl0rfDljlxtGCD7zbs4UepY0CW7EMkHDdoCIDuJmr0Z-KRzJQEX2yg8qktkugGiDP9X0xpfgPeRHzZ5s1pRMByyH8G_Wg7JTKP82nDh9TeymZ9v_YOV3g4QiR_yV6Im0FSJgfkXMbCo7hOsWwJz04wLFdXyb0XZZXf2pOzMkTVMSz1SOGa6T_KTPvY1e0OXkRoVA.jpg"
+    ],
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "volhov-rybec-82-135-tg-5170",
+    "water": "volhov",
+    "fish": "Рыбец",
+    "coord": "82:135",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "25",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5170",
+    "postText": "#волхов@rr4fiching\n#задания@rr4fiching №26 Экстра\n\n🐟 Рыба: Рыбец\n🗺 Точка клева: 82:135\n🎣 Клипса: 25\n\n👤 Автор: TeZzZka\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T11:14:25+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/umt8fcZv0448079knWjeEApAHIZ2E3f6r0C1fid5MTovp7UwC0DdP3hPK57Rjzm0jfopmplQaML28x4gf57fAhf1zke58D7XA6Cb-9C2O4rFfrVSFhE9cWjlpVilZ-9nOB0L7VK6qM0wUPEY7q-gnOceWALvHUT0BmnLxHkT5StOLKjHSzWWEjHjzGSDOrauwkZhA6T3GdeHy9RdLqpNhFHP06HHiKoSK9Vj-zMYB85OgNdQdEfjs7SEf3gqztHluIAfujm2-_7qIxtxka0VeJXi-4b9M-Dxwd02fOmbmq5gfp03bXawEHJNgOySfcGYiUrx6NlmnqcdeAdBsIiBFA.jpg",
+      "https://cdn4.telesco.pe/file/AGlO2lnqgg0P2bgvHQkhlFhmlnASLbdbesSdkG2hFWdKLcP-gWX_NSdiuo1wxp-AudqlbbCn1ghbJIpZ9oYXKWI7kEqsviTVAQCWfkDJQF92ED3eQarovAcyh8CoDF03TpN3kns4K2iJ9GRiH4aCMdod24v2CoPIZW-jFkpUCkQnO-406H8K-wH_vnRkeMPWQQyusOrehJClpChm6wF-Xr2F12J1zH5FmvfwxJuvZXkyEGLgIFTZCTC86eZTfRWC9M6Y6AOdmIsxACWZdhDpc-cAbwSv1KJ6rsp2B84FUp0m3aceS1MCR2mELKFcUc2QRpeaAga8X1yzpejy53MxoA.jpg",
+      "https://cdn4.telesco.pe/file/aHtOeoX0m__3LrgDznBH5w_wJvbu_-I0lp7DDrBDScwaZ35SqyWFAT_4y1vNeNbNfeMH7NUkRrboxbNX3ob_OzG0UYD3Ey2-uwlc-Zx9N66GLqQQUrIJXDvStNRWUWwnJ34scoaF6-jzuFrvWgi1z8ypjPbf56J5YCFC9oLOv6IfXg8ZX_-RxqOk2UJYcvdWB85NjmspiT2y2euiYK3gevdQyzfZq_Fp_k79d-mI7ZRZRTmXUMrEkYStLpfQsfg0j2udJdazeMSEAQ3Apv6JigEvpJmvgHOIbJ4rowsxX9rfJ_rwd5bqIOnqUVVxjM15xGoQqQKoKev41pejX9G78Q.jpg",
+      "https://cdn4.telesco.pe/file/hRJ5P1JIkAaP4032QmzCU5UUqPiFiAjXM_6-8z1gR-xIZ_ZOWbRRzNkmS6XJbjeKf6u8WNlY054LB5nX5ntEwtfNJ_4NeqkrAXeDDcXX6MYgxOjtBLrdgAmtAuUiEnX8Y3ZFUMXDXW_YZMjrdJYVeQitv0xW4o5iq_iM-TJnVwpOJ2iFXFp6-N6JGszAppzBRvrk8xfvcifLj0jYPoiZRlm0G2C3iJcTH7LszX27KFzVJyBl2uQiQwBFqF7fd_mPDUeY9IvRuCNaRBczHV4j4yK8wID61CqRp3OniWrnrkROhoEqdDPBEn02psUZG2tqfyZ14y1bGfvCb30zKSZ5GA.jpg",
+      "https://cdn4.telesco.pe/file/ue2YT5m2nNsoovVXmgi2vXpHVaWSuef7R_kcsrlQCY2e4MxRB3ITGUIvPL2bRCruQ1Vlsl61CZaisrwK5_6xnZhPZ-fRvx-dhUF68EHidlXhO2kUlHmqZRe0PsQ8vKZ_Ezk3QjF86phJ_LmCMOaqUpmo68hgh736hOL2Bob_ID42tPEoN09pIXxh4W3o1GHoSN1EXWc8JgON2aLY4vWcMRSx13E3aG8_12uWwNp7jlJh9Qt8FqwKRHEHGvEQ4frNQngnzYQ3AIAu0SvXwQIyD9P7H8ZzBBN8_yjelOxvv9LNc6qqLbUb4K9XD3VnLGopcE6PtSVTPoXZhayN5epK9g.jpg",
+      "https://cdn4.telesco.pe/file/HQ1gtjOAUn6RmH3oGb6EE26ggi9rL8t3hJJvpjusGMkUvt-NW5YtIrPTJF9M1uhOPD7MNbkwcrZewQvcecmuj1XhssFZx6PQyrVU_NKuHbDH9saTFeoD_Q0rH5AnCcPizlLpl4WjXblOioJ7W5VOuApoEy2DCT0s8WP62TxwIXc0Bk06dF5RSAy81eJyAIcJL3QAqawRw3J5pDfG3u4khW2fpBlv2cBuVbCdTdwsGBerO7tXGkUNuiUxSj6PYryv6o3Xa3OIcLOQ5Xl8M_JAEkxpA8kmaQ8PIVDGXowBk0RTriQLkwCwbl7m4VEGONNix8COwCzFmYtS7iuZDWv4kA.jpg"
+    ],
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "yantarnoe-karp-zerkalnyy-albinos-83-145-tg-5176",
+    "water": "yantarnoe",
+    "fish": "Карп зеркальный альбинос",
+    "coord": "83:145",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "38",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5176",
+    "postText": "#янтарное@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Карп зеркальный-альбинос\n🗺 Точка клева: 83:145\n🎣 Клипса: 38\n🌡 Температура воды: Нормальная\n\n💬 Комментарий: 🎯 Квалификация: Карпфишинг\nЯ честно говоря в огромном шоке, вот такой подарочек на нг от игры)) Всем Нхнч\n👤 Автор: Liuwlivuv\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T11:16:58+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/LsqmnvJE1sxdkoFlvDHPRFCw80s_7UjB0PRc1uzchs-jLprRmCEaJkAjZdRsOp-eWfGMNNQ8AgocDxB9pvgO1GsFCKbnxID7ehUuYY5MoyqO-QWtJ-lUxCrgWAuwZG9slEA4fOTAY42wOWil6VMVylBPSS3De4A9EZnwk9-aHj33T_u_jcCAj8wsBBwm2dQy2tFqclJiG2j5jmO6P_r7TxyoGU_qwots5csqT65xLfdgcg0K97sjx_yVpFDSYtv8sQ2AlgWkzfwsOkqWpm1kN3wes-a8ETnqfqxjXfEBmWW6RqdxANPt995gt5sh2Wj7r8uO1Hmpg5mV-b7EiYg9uQ.jpg",
+      "https://cdn4.telesco.pe/file/fXD-SphzXm7_h5Bed4E0v3AOuQTSSl-AUiOIVKkrNnqUn1lG5H2ozHy9znrIAjV7M6-6S3NpxJ5dQAcsOtqx10W-9dHSlGss1Bm8a-_l1gbdl-SZl7DmufqkqWCYhRI-16Vq9GHVUWVHqKqL7AokFNPtLV8S8WvAxFAdAcCDj5qaPYZGbA0xY78Zjs8QjVDBbKt-otUPTShGspC0048y-5FeU_nFI23ibzIyVGcNghFT-i6uZFL5CR24BErD1Uwhywr9sAJE9aM6-McSskfnfh7VuhDb6rjLyV2OugbPSzlnOZGoaV1esn39jyvY4phHH3RmqWywgzcYM96R66AiFg.jpg",
+      "https://cdn4.telesco.pe/file/Bfryu0pt-SWZNoH8dTx2MvEo4bz0Peyr_ytVJEdZN0IiUOw6slcBjYyKKeZgB-E5aBENA4_0uWX5qklDiFsuZIVO9PivyGZo5qBRlr4SSEKh1hMdGsYd_V1iYi_EFKbhG6vkRRm1igvTyZnGPboQSnJAsNAx94mbhJdlQVO7_qtqtG_ytS1-Zsbv-dpjJ986tnoebuFkH-9Qd191HvKN7cIiXmQ5sjbO46Q6bCFRFawk_oujXmjqE1DSFdfoDuexOipJ_lCJ5fCPfXHK9exFhCi-y4CKj6ISAvQB8pDUKbcLclCXXMH2xkRhFP-EKoXdEtm1bL4thGRNE_FpoOyJYA.jpg",
+      "https://cdn4.telesco.pe/file/oV9vqbZRC2D3NW4n1_47xrE1CyRNLhWitd8OAsU1tGkUlWQPdEViQHEqdvHvHWnOJmy9KpesBu5uWj55us8rrmkdVbg9sXiF0Sf8ty0sw0XzY6CsA-4LX2pL-RN6bIhfMShZn0j7qLu4X5czrR1sUFjDtAYDY3qU4h109o2e7Akzr1t0jkv_vCnl6JJ6TrxAo31hd97M7EXa7zIPw1leakFBzW2SkFIcfsS3WacYCkSdqwZZJH2Y-xqCamsLW3nwcazDG7W8x-G_JxaD6aMj0oeXgnEO47uo8u7CP3hJmSHHnUMzBLh63og3RchxrEQjUE7iIOkKuNHDtdqGyaYUCw.jpg",
+      "https://cdn4.telesco.pe/file/toqtoSHGMtJs0XrkuMxeF1UKQ0OxPi8QgG8HtA0j32bO-HAM7qVnkLYJENAZlCEiSgxi2YClP44TpZOd6YGwEPafRO82J1MIVmpPZwasxwisBcmnf2VYZpa7Hoxx96bLvL7lxGoUvHhzLYsy4FZZwHPQWmvcXQcsuTAgXR9MwQt-U9WFllVgl4MK8BGI8XDlsH0jd1WT9RBj5Nm_wFdz0vQFgssmFS2MtzMTgqf27_Qor9hmpqEf0eD93ikew6VawoUSt_JysTq0Ed7GpisZkXngm56L41KgAn_Tvg5jgQzVJz2YagW4uPfbSIvsfHLnVbtyLKvq2BHsfD_cjSRtKw.jpg",
+      "https://cdn4.telesco.pe/file/BZb19lVwDbPPONm3K4IPw_ae9OvpDlMmjZq_zvzWYYB-6CqriiLS8W4nH2ap-wGB40JkUQEZljWsfu9FNEwhOduYJF3S5JSM25KC1aDlhLfn3x0ljCR66QA6okguNRFNlm511rfh4jySRoSmKw46q6UdhAbb6TOP9xqLddIDcfwXz9I6IKKYLlGHRoqTMDHNtDfKP-6kBnCLv5vukV-IdUAjFAjpF-hvJelmPzrTY5P6B5NdZFYglSzax2SUvr2kz9wxjVsaViC0qy6cguP42FAOzSLnVolFKNqTR5nEhei7B0mM5jWSNt789jy-Ps-QOIZDvORfFlS9LLBptV2dIg.jpg"
+    ],
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "komarinoe-ersh-96-87-tg-5184",
+    "water": "komarinoe",
+    "fish": "Ёрш",
+    "coord": "96:87",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "20",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5184",
+    "postText": "#комариное@rr4fiching\n#задания@rr4fiching №28 Обычные\n\n🐟 Рыба: Ерш\n🗺 Точка клева: 96:87\n🎣 Клипса: 20\n\n👤 Автор: Роман.Александрович\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T11:18:39+00:00",
+    "photos": [
+      "https://cdn4.telesco.pe/file/nbGoXm6VOVS4_-0IurWHTq5H7rlleE59Eyrwkyj6NFrwspHAje0aZm2gexB2rzcGTXlDh7h00sRUivUwf34b3LHrxl56ryTokRTztNFNwmcYzgs8a28qkmRZz3EyeiwE28LUX9be0HcZVdMX8xtpXpGL78sNhBvppHBS2W_Ci0qU8fUZlFIvOBnCllcqUs6_QiEaTHsQ8Vm0lqioctUJisLFs7qBK9gOq9cBIdtbRMHeeQYQonA3pGGwz0Gem2SSAu2tiYJ6u36ozUk_tGJyhzCVUTNm4Vehu3Nbn204ILdwAYX2y5sMKalKj6F8dLORQ3y6PZ9KZ2GHdRxE_Y8YMg.jpg",
+      "https://cdn4.telesco.pe/file/gl56rSV8CIUonchObJeg9QHgh6gsSyvNYs5w8E4xKy9UNIQtMtQBIjEIedQspoM6RQdXFTOXbanaUaTd3p1j6xguu5IaMRzqIFMGd2diJb-wSkcrYgIyW-83OUW_l-gmDiLNloEuKKzsi_tkNkeDC0aV7AHp1n6PWmechdb5rI_WMlxcjx8uUTUpZ-zBjBwY5uqPyz8p0NQrP0qDJAX_yq7ZJ3VdH-6ERyH-gOy4Y1avefELlJSbPDyTzMeVTjaGu7ixWhZus9cbYt4ueBpnFhECsDFSfYWtDFgUADe9mzlIbAbfhOjvrz0IsDGZDL6pK8BksRJMSC0NzJ9Ey2nBmw.jpg",
+      "https://cdn4.telesco.pe/file/EGI0Ueko0d1ILkwi--Ej2isgI6QQZDA2I0fTu11mphxnoSUojnfJJJMlj5wP7-EKPCfCoMTVUv7DjzChpbouJBGwM4-PTT1RGRWLF0XmMiiBN8s6-YdETAq19aQP5kHi6wESJ3tBT4-IG_QyJWlBla1LnrCMOtIAneysWflikKdKaVpIIFqnQvUvpyFg2aorG46K1IvOEECJIcJxgAYUcvEQzs0mJgN7IRJECc9EDtskgyxI94eEZLOvdan7lEjT16Kyzx4gtB9nitptB_NRMTFRqcMnFG2o9icCPO7yIGp1bqOk6__kZr0907ow3nGCosCRFQj9OjA6LyHj_4KV9w.jpg",
+      "https://cdn4.telesco.pe/file/F5cxrWxuuDEMmMa5fMR_bGcym1a_PUvihKSTeeVnq2KK3xT7dCOZusVHM2aW7T4z5VmatM-cx3mEWBgpUSJ8nedGyycxOM4Xi0UXb6ikyoApmdVPT8bQRUTWimWZNdjppFbUka2RtMaUzb2edOUttG58czSBwpXr5tXJDTyB2--aKU1au6EoZ_9lqyLJhloxJGI3m5m0mNGcgzB-u5HuEQr9jb1MEYmIpnhaf1rL1QN45XFSL66dA0HkbPjsgj9mQRtSnqH_2NsjNwM_R8kcXBobVKx-ZbXGtaUA3bv98i8TaDrjaI4CjzXoz8f8qrcTCgccw4ryuucuCggPdTg-Fw.jpg",
+      "https://cdn4.telesco.pe/file/Sg_EWRotL8SdI0bRIFaFEIwL_EaOGxD8JveH69jHy_wE_foa-HiDQ19ZUn50JaC-__MGbppwHOPZtTby0rMcorlzO-HPwd3o_XNPi9KtqoU-DXeRZ_GWH61ixYbmWkmldG0kcdwxxtnc6rCXNpnQeifWEXCeMtYoI-V3olgrxKLzY1E9Wj8-FtzHRjEAg5n4vPtpo99tl-1ikcV28io_ZVRpW8KVUcU7-x08ro3yIZ1VkTF14rdkuzEuecJCKoskjXno3BdDh0O4_BU7-3PtAIolUVmQHQKWNtN2TyyJtHlL7sdu_RVXoLrdzxt75VA9P0rXkLOx72HoBi3TpPYCnQ.jpg"
     ],
     "addedAt": "2026-12-31"
   }
