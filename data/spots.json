@@ -7324,15 +7324,16 @@
     "note": null,
     "verified": false,
     "sources": [
-      "tg-vlad-rr-4"
+      "tg-vlad-rr-4",
+      "tg-rr4fiching"
     ],
-    "post": "https://t.me/Vlad_RR_4/1429",
-    "postText": "#вьюнок@vlad_rr_4 \nТрофей⭐️\nРыба🐟: Елец\nКоординаты🚩: 87:103\nСпуск📏: 30-40\nНаживка🪱: Кастер\nАвтор: Владислав Кузьмин",
-    "postDate": "2026-12-28T16:24:37+00:00",
+    "post": "https://t.me/rr4fiching/5221",
+    "postText": "#вьюнок@rr4fiching\n#трофей@rr4fiching\n#задания@rr4fiching №15 Экстра\n\n🐟 Рыба: Елец\n🗺 Точка клева: 87:103\n🎣 Глубина: 30\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T12:19:19+00:00",
     "photos": [
-      "data/photos/Vlad_RR_4-1429-1.jpg",
-      "data/photos/Vlad_RR_4-1429-2.jpg",
-      "data/photos/Vlad_RR_4-1429-3.jpg"
+      "data/photos/rr4fiching-5221-1.jpg",
+      "data/photos/rr4fiching-5221-2.jpg",
+      "data/photos/rr4fiching-5221-3.jpg"
     ],
     "addedAt": "2026-12-28"
   },
@@ -8077,15 +8078,13 @@
     "sources": [
       "tg-rr4fiching"
     ],
-    "post": "https://t.me/rr4fiching/5184",
-    "postText": "#комариное@rr4fiching\n#задания@rr4fiching №28 Обычные\n\n🐟 Рыба: Ерш\n🗺 Точка клева: 96:87\n🎣 Клипса: 20\n\n👤 Автор: Роман.Александрович\n\n✍️ Предложить пост\n⚡️ Барахолка",
-    "postDate": "2026-12-31T11:18:39+00:00",
+    "post": "https://t.me/rr4fiching/5218",
+    "postText": "#комариное@rr4fiching\n#трофей@rr4fiching\n\n🐟 Рыба: Ёрш\n🗺 Точка клева: 96:87\n🎣 Клипса: 20\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T12:17:05+00:00",
     "photos": [
-      "data/photos/rr4fiching-5184-1.jpg",
-      "data/photos/rr4fiching-5184-2.jpg",
-      "data/photos/rr4fiching-5184-3.jpg",
-      "data/photos/rr4fiching-5184-4.jpg",
-      "data/photos/rr4fiching-5184-5.jpg"
+      "data/photos/rr4fiching-5218-1.jpg",
+      "data/photos/rr4fiching-5218-2.jpg",
+      "data/photos/rr4fiching-5218-3.jpg"
     ],
     "addedAt": "2026-12-31"
   },
@@ -8113,6 +8112,30 @@
       "data/photos/rr4fiching-5197-4.jpg",
       "data/photos/rr4fiching-5197-5.jpg",
       "data/photos/rr4fiching-5197-6.jpg"
+    ],
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "kuori-ryapushka-129-109-tg-5215",
+    "water": "kuori",
+    "fish": "Ряпушка",
+    "coord": "129:109",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4fiching"
+    ],
+    "post": "https://t.me/rr4fiching/5215",
+    "postText": "#куори@rr4fiching\n#трофей@rr4fiching\n#задания@rr4fiching №20 Обычное\n\n🐟 Рыба: Ряпушка\n🗺 Точка клева: 129:109\n🎣 Глубина: 150\n\n✍️ Предложить пост\n⚡️ Барахолка",
+    "postDate": "2026-12-31T12:15:42+00:00",
+    "photos": [
+      "data/photos/rr4fiching-5215-1.jpg",
+      "data/photos/rr4fiching-5215-2.jpg",
+      "https://cdn4.telesco.pe/file/esJq5iHQRoCfy_FhOHUKSufUN-nwS3a8z2wtiBGBImE2kvcr7TjM3zLFCJuxce-dOU-0EQg2E_X7uitc3c2_NAjQeHqnN-EL0buRpQKMovbKdil0P6cUipk2IFWLE4iYsCEyA-pwimQ6Utr-rlMJdj6ZUd-lORHRG7I94pGlM4pcTEZ_VeGDhqtzOVHH4w-0ovD1Qq_fpORmtIXkPUNXXEKjhAu9AmsZ2tTY7MQO3t83LQQQqlfd-Y9YAE_O1qpy5z4f0sZmwnXReYpxvajGdp_MEMani9OudKqsnl2JPpfNYVrxWlMB2nzL05dhnwXhMFj75Xl4IyNwGS0ouuARAw.jpg"
     ],
     "addedAt": "2026-12-31"
   }
