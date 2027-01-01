@@ -8189,5 +8189,32 @@
       "data/photos/rr4fiching-5234-4.jpg"
     ],
     "addedAt": "2026-12-31"
+  },
+  {
+    "id": "mednoe-ryba-67-59-tg-122764",
+    "water": "mednoe",
+    "fish": null,
+    "coord": "67:59",
+    "place": null,
+    "bait": null,
+    "groundbait": "молотый горох, смесь специй popup 16 (дробл), жгучий 6, специи 8/12, специи.",
+    "clip": "8",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122764",
+    "postText": "#медное@rr4pepper\n💰 Фарм серебра\n📌 Точка 67:59, клипса 8\n💧 Температура нормальная\n💬 Смесь специй popup 12 + Пряности + Дьявольски жгучий. Прикорм - молотый горох, смесь специй popup 16 (дробл), жгучий 6, специи 8/12, специи.\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2027-01-01T02:27:28+00:00",
+    "photos": [
+      "data/photos/rr4pepper-122764-1.jpg",
+      "data/photos/rr4pepper-122764-2.jpg",
+      "data/photos/rr4pepper-122764-3.jpg",
+      "data/photos/rr4pepper-122764-4.jpg",
+      "data/photos/rr4pepper-122764-5.jpg",
+      "data/photos/rr4pepper-122764-6.jpg"
+    ],
+    "addedAt": "2027-01-01"
   }
 ]
