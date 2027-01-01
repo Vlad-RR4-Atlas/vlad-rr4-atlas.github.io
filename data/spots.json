@@ -8216,5 +8216,28 @@
       "data/photos/rr4pepper-122764-6.jpg"
     ],
     "addedAt": "2027-01-01"
+  },
+  {
+    "id": "kuori-ryapushka-133-90-tg-1448",
+    "water": "kuori",
+    "fish": "Ряпушка",
+    "coord": "133:90",
+    "place": null,
+    "bait": "Личинка короеда Личинка поденки",
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-vlad-rr-4"
+    ],
+    "post": "https://t.me/Vlad_RR_4/1448",
+    "postText": "#куори@vlad_rr_4\nТрофей⭐️\nРыба🐟: Ряпушка\nКоординаты🚩: 133:90\nСпуск📏:140\nНаживка🪱: Личинка короеда Личинка поденки\nАвтор: Владислав Кузьмин",
+    "postDate": "2027-01-01T19:07:38+00:00",
+    "photos": [
+      "data/photos/Vlad_RR_4-1448-1.jpg",
+      "data/photos/Vlad_RR_4-1448-2.jpg"
+    ],
+    "addedAt": "2027-01-01"
   }
 ]
