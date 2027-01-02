@@ -8263,5 +8263,57 @@
       "data/photos/Vlad_RR_4-1450-3.jpg"
     ],
     "addedAt": "2027-01-01"
+  },
+  {
+    "id": "ahtuba-shemaya-kaspiyskaya-63-132-tg-122875",
+    "water": "ahtuba",
+    "fish": "Шемая каспийская",
+    "coord": "63:132",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": null,
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122875",
+    "postText": "#ахтуба@rr4pepper\n⭐️ Шемая каспийская\n📌 Точка 63:132, глубина 150\n👤 Автор: Alex_Fisherman_\n💬 Так же клюёт на кастер+муха и кастер+опарыш\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2027-01-02T11:43:46+00:00",
+    "photos": [
+      "data/photos/rr4pepper-122875-1.jpg",
+      "data/photos/rr4pepper-122875-2.jpg",
+      "data/photos/rr4pepper-122875-3.jpg",
+      "data/photos/rr4pepper-122875-4.jpg",
+      "data/photos/rr4pepper-122875-5.jpg"
+    ],
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": "yantarnoe-karp-krasnyy-starvas-cheshuychatyy-83-145-tg-122885",
+    "water": "yantarnoe",
+    "fish": "Карп красный Старвас чешуйчатый",
+    "coord": "83:145",
+    "place": null,
+    "bait": null,
+    "groundbait": null,
+    "clip": "40",
+    "note": null,
+    "verified": false,
+    "sources": [
+      "tg-rr4pepper"
+    ],
+    "post": "https://t.me/rr4pepper/122885",
+    "postText": "#янтарное@rr4pepper\n✅⭐🐡 ️Карп красный Старвас - чешуйчатый\n📌 Точка 83:145, клипса 40\n💧Температура нормальная\n👤 Автор: Krivopeplay\n\n✍️ Предложить пост\n🗺 Поиск по водоёмам\n🛒 Барахолка",
+    "postDate": "2027-01-02T11:49:19+00:00",
+    "photos": [
+      "data/photos/rr4pepper-122885-1.jpg",
+      "data/photos/rr4pepper-122885-2.jpg",
+      "data/photos/rr4pepper-122885-3.jpg",
+      "https://cdn4.telesco.pe/file/LBwrLaCbJjz-KrYgYLrcqcnBRvniU8K8cp-mbGNgbo6g4jb3m0Rne5MNCHT18d9QxTDKnaYRFQ-5klMEDXmNQ7BnOF_wmlA3Wev26arZCce_ejX1p0NcdIbYzBSC7meVK5ZcUD5b4V86ImwLW9f1MUjfDZgica-DbT6N5Vr6IVtS5NhiABYeIzfydWr77TORLoICYPww4r7u13AeKZnJfHrs51hIEPCXaOdLvqGjbotkM3Ob7skiCcUJsrEaawe--7iZYCHZhggQgBdSv8RXe6HUt-RY1D54VocaJyBdLYv6frywDwqcrcSiMbp_XUmRfnGLzmswshwTx_tZzfAoVA.jpg",
+      "https://cdn4.telesco.pe/file/UIuq07T0TK8fxeVeTdk3hZwBNTCJa02j-2v-Sid-HXB_nJIUqKOrN1frOF5i1dObDvkH4i-DpP5bTFQXOPp8Xwmkw8tOGv44L92YrdG0PwJOF4e0O-BI8aNO9KeDqogC7dazW7rvPWtOsQnXM7yl24Zv-47A9yh_aPS4Ortm8Qtqo1-dJrkXeMPeRJizJNiViK9eMm1NeFe1pNCaBS6WuEuC_RPpF-en-V_bn22-knzvMl0_EWPnsf7WBHSUihm_37eQ294SlxOXqpUZUYkUlBNhA0AFWmZo4yZJv1D5kCN_kn4cKTRahEnh2DPWs7GABopkRgKbnOhmeSVddvrPsw.jpg"
+    ],
+    "addedAt": "2027-01-02"
   }
 ]
